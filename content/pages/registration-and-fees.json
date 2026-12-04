@@ -1,0 +1,117 @@
+{
+  "title": "Registration, Come & Try and Fees",
+  "slug": "registration-and-fees",
+  "section": "join",
+  "order": 1,
+  "summary": "Register for 2026-27, book a free Come & Try day, sign up for Tiny Tots and see this season’s fees.",
+  "keywords": "register join sign up membership fees cost price come and try tiny tots 3 4 year olds new athlete no refund",
+  "actions": [
+    {
+      "label": "Register now",
+      "link": "https://www.revolutionise.com.au/jac",
+      "primary": true
+    },
+    {
+      "label": "Check your age group",
+      "link": "#/age-groups"
+    }
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "text": "Come & Try — registrations now open"
+    },
+    {
+      "type": "paragraph",
+      "text": "Because we have a strict **no-refund policy**, new athletes are encouraged to attend our Come & Try Day before registering. It is a chance to try the events available for their age group, and all Come & Try participants are also invited to compete at our Opening Day."
+    },
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "Come & Try Day",
+          "value": "Saturday 3 October, 9.30am – 12.30pm"
+        },
+        {
+          "label": "Opening Day Program",
+          "value": "Saturday 10 October — a full competition"
+        },
+        {
+          "label": "How to book",
+          "value": "Use Athletics Registration and choose “Come and Try” as your membership type"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Age groups are based on your child’s **year of birth, not school year**. Check the 2026-27 Age Group Guide if you are unsure."
+    },
+    {
+      "type": "heading",
+      "text": "Tiny Tots — registrations now open"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tiny Tots is a modified introductory program for 3 and 4 year olds (born 2022 or 2023). It builds the fundamental movement skills — running, walking, jumping and throwing — that underpin athletics and other sports."
+    },
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "Length",
+          "value": "8 weeks on Saturday mornings"
+        },
+        {
+          "label": "Sessions",
+          "value": "8.15am – 9.15am or 9.30am – 10.30am"
+        },
+        {
+          "label": "Group size",
+          "value": "No more than 20 athletes per session"
+        },
+        {
+          "label": "Starts",
+          "value": "Saturday 31 October 2026"
+        },
+        {
+          "label": "How to book",
+          "value": "Athletics Registration → membership type “Tiny Tots”"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2026-27 summer season fees"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have a brand new membership and fee structure for 2026-27. As a One Sport Centre we offer membership from Tiny Tots right through to Masters. All membership options are 12-month memberships and include our Winter Cross Country Program."
+    }
+  ],
+  "docs": [
+    {
+      "title": "Athletics Registration",
+      "file": "https://www.revolutionise.com.au/jac"
+    },
+    {
+      "title": "2026-27 Membership & Fees",
+      "file": "assets/files/2026-27-membership-and-fees.pdf"
+    },
+    {
+      "title": "2026-27 Age Group Guide",
+      "file": "assets/files/2026-27-age-group-guide.pdf"
+    },
+    {
+      "title": "Frequently Asked Questions",
+      "file": "assets/files/frequently-asked-questions.pdf"
+    },
+    {
+      "title": "New Parent & Athlete Starter Guide",
+      "file": "assets/files/new-parent-and-athlete-starter-guide.pdf"
+    },
+    {
+      "title": "New Parent Saturday Checklist",
+      "file": "assets/files/new-parent-saturday-checklist.pdf"
+    }
+  ]
+}

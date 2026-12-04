@@ -1,0 +1,9 @@
+# Netlify rebuilds the site whenever someone saves in the editor (/admin).
+[build]
+  command = "node build.js"
+  publish = "."
+
+[[headers]]
+  for = "/assets/data.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

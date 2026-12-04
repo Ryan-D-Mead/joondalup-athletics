@@ -1,0 +1,77 @@
+{
+  "title": "Inclusion",
+  "slug": "inclusion",
+  "section": "season",
+  "order": 10,
+  "summary": "Athletics for every ability — meet our Inclusion Officer and learn about the True Inclusion Method.",
+  "keywords": "inclusion disability para all abilities guide runner classification tim true inclusion method peta drew",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Everyone has the right to equality and inclusion in athletics. Exercise matters equally to the health of every member of our community, and people with disability should have the same opportunities as their peers."
+    },
+    {
+      "type": "paragraph",
+      "text": "We encourage people with both physical and mental disabilities to join us. We make adaptations where needed so everyone can take part and enjoy it. Where an athlete needs a guide, we encourage athletes to learn the skills to assist their peers — building partnership and trust."
+    },
+    {
+      "type": "paragraph",
+      "text": "Unsure if athletics is right for you? [Contact admin](#/contact) to talk through the options. We look forward to welcoming people of all abilities."
+    },
+    {
+      "type": "heading",
+      "text": "Athletics West disability categories"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "Physical impairment",
+        "Vision impairment",
+        "Intellectual impairment",
+        "Hearing impairment",
+        "Transplant impairment"
+      ]
+    },
+    {
+      "type": "note",
+      "text": "You **don’t** need a classification to join Joondalup Athletics Centre."
+    },
+    {
+      "type": "heading",
+      "text": "Meet Peta Drew, Inclusion Officer"
+    },
+    {
+      "type": "person",
+      "name": "Peta Drew",
+      "role": "Inclusion Officer",
+      "photo": "assets/img/671eed_7389dcc66da940febbbc04218cd4b752_mv2_png.jpg",
+      "text": "With more than 25 years of special needs teaching, Peta is passionate about inclusive environments where every individual can participate, thrive and feel valued. She has developed strategies that remove barriers to participation, build confidence and foster positive relationships, and understands the importance of adapting both physical spaces and social attitudes. Please feel free to approach her with any questions."
+    },
+    {
+      "type": "photos",
+      "photos": [
+        {
+          "image": "assets/img/671eed_ce74b6cadd9c4bc8a9b5499d1d6a60b0_mv2_jpg.jpg"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "True Inclusion Method (TIM)"
+    },
+    {
+      "type": "paragraph",
+      "text": "We offer TIM at all Centre competitions. TIM recognises individual improvement: athletes with the biggest improvement on their personal best are ranked 1st, 2nd, 3rd and so on for each event. TIM results appear in Results HQ every week alongside regular results."
+    }
+  ],
+  "docs": [
+    {
+      "title": "Para-athletics classifications (Athletics West)",
+      "file": "https://www.athleticswest.com.au/athletes/para-athletics"
+    },
+    {
+      "title": "TIM explained",
+      "file": "https://www.littleathletics.com.au/true-inclusion-method-tim/"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Centre Championships",
+  "slug": "centre-championships",
+  "section": "competitions",
+  "order": 1,
+  "summary": "Our two-day club championships: Championships A on Saturday 13 March and B on Sunday 14 March 2027.",
+  "keywords": "centre championships club champs nominate nominations event cap late entries exemption",
+  "event": true,
+  "date": "2027-03-13",
+  "when": "Sat 13 & Sun 14 March 2027",
+  "where": "Arena Joondalup",
+  "body": [
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Championships A: Saturday 13 March 2027 · Championships B: Sunday 14 March 2027"
+        },
+        {
+          "label": "Location",
+          "value": "Arena Joondalup"
+        },
+        {
+          "label": "Entry",
+          "value": "All age groups, by nomination. Nomination dates will be announced closer to the event."
+        },
+        {
+          "label": "Late entries",
+          "value": "$25 per athlete, subject to availability for track events"
+        },
+        {
+          "label": "Change of events",
+          "value": "$15 per event, subject to availability for track events"
+        },
+        {
+          "label": "Rosters",
+          "value": "At least 1 roster per nominated athlete over the weekend (capped at 2 for families with multiple members)"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Who can enter"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "Families must have completed their minimum 7 rosters.",
+        "Athletes must have attended at least 50% (7) of JAC competitions.",
+        "Athletes must have competed in an event at least 3 times this season at a JAC meet to nominate for it.",
+        "Athletes can only compete in events they have nominated for."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Event cap (over both days)"
+    },
+    {
+      "type": "table",
+      "rows": "Age group | Max events\nUnder 7 | 5\nUnder 8 – Under 9 | 6\nUnder 10 – Under 12 | 7\nUnder 13 – Under 14 | 8\nUnder 15 – Open | 9"
+    },
+    {
+      "type": "heading",
+      "text": "Exemptions"
+    },
+    {
+      "type": "paragraph",
+      "text": "If your athlete doesn’t meet the requirements due to injury or extenuating circumstances, email admin@joondalupathletics.com.au with supporting evidence by the exemption deadline (announced with nominations). The Board will review it and reply in writing within 48 hours."
+    }
+  ],
+  "docs": [
+    {
+      "title": "Centre Championship Policy",
+      "file": "assets/files/centre-championship-policy.pdf"
+    },
+    {
+      "title": "How to Nominate",
+      "file": "assets/files/how-to-nominate.pdf"
+    },
+    {
+      "title": "Rules of Competition",
+      "file": "assets/files/rules-of-competition.pdf"
+    },
+    {
+      "title": "Parent roster sign-up",
+      "file": "https://signup.com/group/12047332938117780116"
+    },
+    {
+      "title": "Results HQ",
+      "file": "https://www.resultshq.com.au/login"
+    }
+  ]
+}

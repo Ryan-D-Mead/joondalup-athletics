@@ -1,0 +1,68 @@
+{
+  "title": "WA All Schools",
+  "slug": "wa-all-schools",
+  "section": "competitions",
+  "order": 3,
+  "summary": "For secondary school athletes Under 14 to Under 18, by nomination. Qualifier for the Australian All Schools.",
+  "keywords": "all schools secondary students school state event para",
+  "event": true,
+  "state": true,
+  "date": "2026-10-30",
+  "when": "Fri 30 Oct – Sun 1 Nov 2026",
+  "where": "WA Athletics Stadium",
+  "body": [
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Friday 30 October – Sunday 1 November 2026"
+        },
+        {
+          "label": "Location",
+          "value": "WA Athletics Stadium"
+        },
+        {
+          "label": "Entry",
+          "value": "Under 14 to Under 18, by nomination"
+        },
+        {
+          "label": "Qualification",
+          "value": "None required"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "image": "assets/img/1b5b6c_03eeb348540242f295d5cca93ace24cd_mv2_png.png",
+      "alt": "WA All Schools age groups table"
+    },
+    {
+      "type": "image",
+      "image": "assets/img/1b5b6c_1b6fa6117a5b4f7ab17378b9ad64cc80_mv2_png.png",
+      "alt": "Para age groups table"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para Under 20 is offered for Year 12 students born earlier than 2006 (at the Australian All Schools Championships). Para athletes need a State level classification to compete."
+    },
+    {
+      "type": "heading",
+      "text": "National progression"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is the qualifier for the Australian All Schools Championships (4–6 December 2026). The top 2 in each age group per event qualify for the WA State Team."
+    }
+  ],
+  "docs": [
+    {
+      "title": "WA All Schools Event Page",
+      "file": "https://www.athleticswest.com.au/events/299864"
+    },
+    {
+      "title": "WA Team Selection Policy",
+      "file": "https://cdn.revolutionise.com.au/cups/waathletics/files/2whspzywzj6zqsdv.pdf"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Parent rosters",
+  "slug": "parent-roster-information",
+  "section": "season",
+  "order": 7,
+  "summary": "Every family completes at least 7 rosters plus 1 Centre Championship roster. Here’s how it works.",
+  "keywords": "roster volunteer parent help duty signup minimum 7 rosters end of track roles officials",
+  "actions": [
+    {
+      "label": "Volunteer here",
+      "link": "https://signup.com/go/bQDyKbc",
+      "primary": true
+    }
+  ],
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Athletics is unique in that every competition relies entirely on parent volunteers. It can feel daunting at first, but our coaches, administrators, qualified officials, committee members and ex-athletes will guide you and introduce you to the sport."
+    },
+    {
+      "type": "paragraph",
+      "text": "Setting up before competition, parent help, measuring a throw or jump, coordinating a group or packing up — there’s something for everyone. Many hands make light work, and the kids love having their parents close to the action."
+    },
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "Requirement",
+          "value": "Minimum **7 rosters + 1 Centre Championship roster** per family"
+        },
+        {
+          "label": "Choosing roles",
+          "value": "You select your preferred roster when you register"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Our volunteers in action"
+    },
+    {
+      "type": "photos",
+      "photos": [
+        {
+          "image": "assets/img/671eed_25ce00ec32684b29bc6be8cd98570d48_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_eb903a269e054c809f76768f6bcbb8d9_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_5ad55db4174440f3b5b026bce97a313f_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_5f8c0976535643438c069225eecdc389_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_8f7ee53ee3994ca7b7daebc3e022e3b0_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_b358226f865e4899bc14abb9444b5fd5_mv2_jpg.jpg"
+        }
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "title": "Volunteer here (SignUp)",
+      "file": "https://signup.com/go/bQDyKbc"
+    },
+    {
+      "title": "Roster Policy",
+      "file": "assets/files/roster-policy.pdf"
+    },
+    {
+      "title": "Roster role descriptions",
+      "file": "assets/files/roster-role-descriptions.pdf"
+    },
+    {
+      "title": "2026-27 End of Track Roster",
+      "file": "assets/files/2026-27-end-of-track-roster.pdf"
+    }
+  ]
+}

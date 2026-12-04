@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Website Editing Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --purple: #3b1a66; --purple-2: #5b2a9a; --yellow: #f5c518; --yellow-soft: #fff6d6; --ink: #1d1626; --ink-2: #4a4357; --line: #e6e1ee; --bg: #ffffff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.6 Inter, system-ui, sans-serif; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 64px; }
+  header.cover { background: var(--purple); color: #fff; border-bottom: 6px solid var(--yellow); }
+  header.cover .wrap { padding: 40px 20px 32px; }
+  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; font-weight: 700; color: var(--yellow); }
+  h1, h2 { font-family: 'Barlow Condensed', sans-serif; line-height: 1.1; }
+  h1 { font-size: 2.6rem; margin: .2em 0 .3em; }
+  header.cover p { margin: 0; color: #e6dcf5; max-width: 40em; }
+  h2 { font-size: 1.7rem; color: var(--purple); margin: 1.8em 0 .4em; padding-top: .4em; border-top: 2px solid var(--line); }
+  h3 { font-size: 1.02rem; margin: 1.4em 0 .3em; }
+  ol, ul { padding-left: 1.3em; } li { margin: .25em 0; }
+  .menu { display: inline-block; background: #f3effa; color: var(--purple); font-weight: 700; border-radius: 6px; padding: 0 7px; font-size: .9em; white-space: nowrap; }
+  .tip { background: var(--yellow-soft); border-left: 4px solid var(--yellow); padding: 10px 14px; border-radius: 0 10px 10px 0; margin: 1em 0; }
+  .box { border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 1em 0; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .grid .box { margin: 0; }
+  .grid h3 { margin-top: 0; }
+  table { width: 100%; border-collapse: collapse; margin: .8em 0; font-size: .93rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f7f5fb; }
+  .toc { columns: 2; column-gap: 28px; padding-left: 1.2em; }
+  code { background: #f3effa; padding: 1px 6px; border-radius: 5px; font-size: .9em; }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } .toc { columns: 1; } h1 { font-size: 2rem; } }
+  @media print { h2 { break-before: auto; } .box, .tip, table { break-inside: avoid; } body { font-size: 12.5px; } }
+</style>
+</head>
+<body>
+<header class="cover"><div class="wrap">
+  <span class="kicker">Joondalup Athletics Centre</span>
+  <h1>Website Editing Guide</h1>
+  <p>How to update the club website yourself, with no coding. Everything is done through simple forms at <b>joondalupathletics.com.au/admin</b>, and changes go live about a minute after you press Save.</p>
+</div></header>
+
+<div class="wrap">
+  <ol class="toc">
+    <li><a href="#login">Logging in</a></li>
+    <li><a href="#how">How saving works</a></li>
+    <li><a href="#weekly">The weekly jobs</a></li>
+    <li><a href="#tasks">Common tasks</a></li>
+    <li><a href="#season">Starting a new season</a></li>
+    <li><a href="#tips">Tips for photos and PDFs</a></li>
+    <li><a href="#limits">What needs a web developer</a></li>
+    <li><a href="#help">Getting help and undoing mistakes</a></li>
+  </ol>
+
+  <h2 id="login">1. Logging in</h2>
+  <h3>The first time</h3>
+  <ol>
+    <li>Create a free account at <b>github.com</b> (GitHub is where the website’s files are kept). Use your own email address.</li>
+    <li>Send your GitHub username to the website administrator. They’ll add you as an editor.</li>
+    <li>Check your email for the invitation from GitHub and press <b>Accept</b>.</li>
+  </ol>
+  <h3>Every time after that</h3>
+  <ol>
+    <li>Go to <b>joondalupathletics.com.au/admin</b> (bookmark it).</li>
+    <li>Press <span class="menu">Sign In with GitHub</span>.</li>
+    <li>You’ll see the editor, with a menu down the left side.</li>
+  </ol>
+  <div class="tip">The editor works on a phone, but it’s easiest on a laptop or tablet.</div>
+
+  <h2 id="how">2. How saving works</h2>
+  <ul>
+    <li>Open something from the left menu, make your changes, then press <span class="menu">Save</span> at the top.</li>
+    <li>The website updates itself about <b>1 to 2 minutes</b> later. Refresh the site to see it.</li>
+    <li>Every save is recorded, with who made it and when, so nothing is ever lost.</li>
+  </ul>
+
+  <h3>What’s in the left menu</h3>
+  <table>
+    <tr><th>Menu</th><th>What it controls</th></tr>
+    <tr><td><span class="menu">Season calendar</span></td><td>Every date of the season. The homepage “This week” banner and the calendar table update from this automatically.</td></tr>
+    <tr><td><span class="menu">Pages</span></td><td>Every page of the site: text, documents, photos and buttons. You can also add new pages here.</td></tr>
+    <tr><td><span class="menu">Sponsors</span></td><td>Sponsor logos, levels (Gold/Silver), website links and the Gold sponsor profile pages.</td></tr>
+    <tr><td><span class="menu">Photo albums</span></td><td>The albums on the Club life page.</td></tr>
+    <tr><td><span class="menu">Weekly awards &amp; records</span></td><td>Each Saturday’s award winners and new records.</td></tr>
+    <tr><td><span class="menu">Age groups &amp; Facebook groups</span></td><td>Age group coaches, event specification PDFs and Facebook group links.</td></tr>
+    <tr><td><span class="menu">Shop products</span></td><td>Products shown on the Shop page (until the Square shop is connected).</td></tr>
+    <tr><td><span class="menu">Settings</span></td><td>Club contact details, links, homepage photo, the current season and the program PDFs.</td></tr>
+  </table>
+
+  <h2 id="weekly">3. The weekly jobs</h2>
+  <div class="tip"><b>The homepage banner updates itself.</b> Each week it moves on to the next Saturday from the Season calendar. It shows the right program, and on Saturdays with no competition it says so.</div>
+  <div class="grid">
+    <div class="box"><h3>New program PDF?</h3>If Program A or B has changed: <span class="menu">Settings</span> → <b>Programs</b> → upload the new PDF → Save. Every Saturday that uses that program now links to the new one.</div>
+    <div class="box"><h3>Weekly awards</h3><span class="menu">Weekly awards &amp; records</span> → <b>Add week</b> → date, title, then add each award and record. Photos are optional. Save.</div>
+    <div class="box"><h3>Results</h3>Weekly results stay in Results HQ. To add a results PDF: <span class="menu">Pages</span> → <b>Results</b> → <b>Documents &amp; links</b> → Add → upload → Save.</div>
+    <div class="box"><h3>Newsletter</h3><span class="menu">Pages</span> → <b>The Joondalup Journal</b> → <b>Documents &amp; links</b> → Add → title (e.g. “Issue 5 – 21 Nov”), upload the PDF, season “2026-27” → Save.</div>
+  </div>
+
+  <h2 id="tasks">4. Common tasks</h2>
+  <h3>Change a date or add an event to the calendar</h3>
+  <ol>
+    <li><span class="menu">Season calendar</span> → open the date (or press <b>Add date</b> at the bottom).</li>
+    <li>Choose the <b>Type</b>: JAC Saturday competition, No JAC competition, State or other event, Key date, or Heading row.</li>
+    <li>For JAC competitions, pick the <b>Program</b>. Leave “Who” and “Where” blank for all age groups at Arena Joondalup.</li>
+    <li>Save. The order doesn’t matter: the site sorts everything by date.</li>
+  </ol>
+
+  <h3>Update an event page (e.g. Centre Championships)</h3>
+  <ol>
+    <li><span class="menu">Pages</span> → open the page.</li>
+    <li>Change <b>Event date</b>, <b>Event dates (as shown)</b> and <b>Venue</b> at the top.</li>
+    <li>Under <b>Page content</b>, open the <b>Key facts</b> block to change dates, entry rules and fees.</li>
+    <li>Save.</li>
+  </ol>
+
+  <h3>Add a document (PDF) to any page</h3>
+  <ol>
+    <li><span class="menu">Pages</span> → open the page → scroll to <b>Documents &amp; links</b> → <b>Add document</b>.</li>
+    <li>Type a clear title, then press <b>Upload</b> and choose the PDF. To link to another website instead, paste its address.</li>
+    <li>Use the up and down arrows to change their order. Save.</li>
+  </ol>
+  <div class="tip">Every document you add also appears in the <b>Document library</b> and in the site search automatically.</div>
+
+  <h3>Remove an old document</h3>
+  <p>Open the page → <b>Documents &amp; links</b> → remove the document (use the menu on its row) → Save. For old results, move them to the <b>Historical results</b> page instead: add them there first, then remove them from the Results page.</p>
+
+  <h3>Add photos</h3>
+  <ul>
+    <li><b>Club life page:</b> <span class="menu">Photo albums</span> → open an album → <b>Add photo</b> → upload. To start a new album (e.g. “Christmas celebration 2026”), press <b>Add album</b>.</li>
+    <li><b>North Metro Challenge, Awards nights and similar pages:</b> <span class="menu">Pages</span> → open the page → <b>Photo and results sections</b> → open the section → <b>Photos</b> → add. The “Photo coming soon” spaces fill up as you add photos.</li>
+    <li><b>Any other page:</b> add a <b>Photo gallery</b> block in <b>Page content</b>.</li>
+  </ul>
+
+  <h3>Change the wording on a page</h3>
+  <p><span class="menu">Pages</span> → open the page → <b>Page content</b>. Each piece is a block (paragraph, heading, list, key facts, table…). Open a block to edit it, use the arrows to reorder blocks, or press <b>Add</b> to insert a new one. In paragraphs, write <code>**bold**</code> for <b>bold</b>, and <code>[link text](https://address)</code> for a link.</p>
+
+  <h3>Update the committee or coaches</h3>
+  <p><span class="menu">Pages</span> → <b>Committee</b> (or <b>Our coaches</b>) → <b>Page content</b> → open the <b>People</b> block → edit names and roles, add or remove people, and upload photos → Save. Age group coaches are under <span class="menu">Age groups &amp; Facebook groups</span>.</p>
+
+  <h3>Sponsors</h3>
+  <ul>
+    <li><span class="menu">Sponsors</span> → <b>Add sponsor</b> → name, level, logo, website → Save. The logo appears on the homepage, the footer of every page, and the Our sponsors page.</li>
+    <li>For a <b>Gold</b> sponsor, also fill in the profile page address, one-line description, About paragraphs, services and contact details to create their own page.</li>
+    <li>To change a level, just change <b>Level</b>. To remove a sponsor, use the menu on their row.</li>
+  </ul>
+
+  <h3>Fees, registration and contact details</h3>
+  <p>Fee amounts are on <span class="menu">Pages</span> → <b>Registration, Come &amp; Try and Fees</b>. The registration link, roster link, email, phone and social links are all in <span class="menu">Settings</span>. Change them once and they update everywhere on the site.</p>
+
+  <h3>Add a new page</h3>
+  <ol>
+    <li><span class="menu">Pages</span> → <b>New page</b>.</li>
+    <li>Fill in the title, web address (e.g. <code>presentation-night</code>), menu section and position.</li>
+    <li>Add a short description, content blocks and documents. Save. It appears in the menu automatically.</li>
+  </ol>
+  <p>To take a page down without deleting it, tick <b>Hide this page</b>.</p>
+
+  <h2 id="season">5. Starting a new season (once a year)</h2>
+  <ol>
+    <li><span class="menu">Settings</span> → change <b>Current season</b> (e.g. 2027-28) and <b>Season start year</b> (e.g. 2027). The age group finder updates itself from this.</li>
+    <li><span class="menu">Settings</span> → upload the new <b>Age group guide</b> and <b>Program</b> PDFs.</li>
+    <li><span class="menu">Season calendar</span> → remove last season’s dates and add the new ones from the official calendar.</li>
+    <li><span class="menu">Pages</span> → <b>Competition Calendar</b> → upload the new calendar PDFs under Documents &amp; links.</li>
+    <li>Update <b>Registration, Come &amp; Try and Fees</b> with the new fees and dates.</li>
+    <li>Update each competition page with the new dates. Move last season’s results to <b>Historical results</b>.</li>
+    <li><span class="menu">Age groups &amp; Facebook groups</span> → update coaches and event specification PDFs.</li>
+  </ol>
+
+  <h2 id="tips">6. Tips for photos and PDFs</h2>
+  <ul>
+    <li><b>Photos:</b> landscape photos look best. Phone photos are fine, but keep each one under about 3 MB. If a photo is larger, send it to yourself by email, choose “medium” size, and upload that.</li>
+    <li><b>Photos of children:</b> follow the club’s photography policy and only use photos of children whose families have agreed.</li>
+    <li><b>PDFs:</b> name the file clearly before uploading (e.g. <code>program-a-2026-27.pdf</code>). Keep PDFs under about 10 MB.</li>
+    <li><b>Replacing a document:</b> upload the new file into the same document row, so the title and position stay the same.</li>
+  </ul>
+
+  <h2 id="limits">7. What needs a web developer</h2>
+  <p>Everything above can be done in the editor. A web developer is only needed for:</p>
+  <ul>
+    <li>Changes to the design, colours, layout or menu structure.</li>
+    <li>New features (for example, a new kind of page or an online form).</li>
+    <li>Moving the website to a new domain or host.</li>
+  </ul>
+
+  <h2 id="help">8. Getting help and undoing mistakes</h2>
+  <ul>
+    <li><b>Made a mistake?</b> Open the same item, fix it and save again. Every past version is kept, so an administrator can always restore an earlier one.</li>
+    <li><b>Something looks wrong on the site?</b> Wait two minutes and refresh. If it’s still wrong, check the item you last saved.</li>
+    <li><b>Can’t sign in?</b> Check you accepted the GitHub invitation email. An existing editor can re-send it.</li>
+  </ul>
+  <div class="tip">Keep at least <b>two club members</b> as editors with full access, so the club never depends on one person.</div>
+</div>
+</body>
+</html>

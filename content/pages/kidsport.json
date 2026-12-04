@@ -1,0 +1,46 @@
+{
+  "title": "KidSport",
+  "slug": "kidsport",
+  "section": "join",
+  "order": 3,
+  "summary": "Eligible families can get up to $300 a year towards registration fees with KidSport vouchers.",
+  "keywords": "kidsport voucher subsidy financial assistance health care card pensioner concession discount code",
+  "image": "assets/img/1b5b6c_b991d5f2869e4b02a24ec0e63bc00539_mv2_jpg.jpg",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "We accept KidSport vouchers towards registration fees. KidSport helps eligible Western Australian children aged 5 to 18 take part in community sport and recreation by contributing to club fees, and aims to connect these children and their families with the community."
+    },
+    {
+      "type": "paragraph",
+      "text": "Eligible families (children with a Health Care or Pensioner Concession Card) can receive up to **$300 per financial year**."
+    },
+    {
+      "type": "heading",
+      "text": "How it works"
+    },
+    {
+      "type": "numbered",
+      "items": [
+        "Apply for KidSport using the link below.",
+        "Email your voucher code to our admin team.",
+        "We will email you a discount code.",
+        "Use that code when you complete registration."
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Please **don’t complete registration** until we have emailed you your discount code."
+    }
+  ],
+  "docs": [
+    {
+      "title": "Apply for KidSport",
+      "file": "https://www.dlgsc.wa.gov.au/funding/sport-and-recreation-funding/kidsport"
+    },
+    {
+      "title": "Email your voucher code",
+      "file": "mailto:admin@joondalupathletics.com.au?subject=Kidsport%20Voucher%20Code"
+    }
+  ]
+}

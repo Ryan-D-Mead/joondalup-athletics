@@ -1,0 +1,28 @@
+{
+  "title": "Parent Handbook",
+  "slug": "parent-handbook",
+  "section": "join",
+  "order": 4,
+  "summary": "Our annual handbook: training, calendar, programs, Senior Strive, State events and end-of-season awards.",
+  "keywords": "handbook parent information booklet guide trophies awards",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "This annual booklet is a handy reference for everything you need to know about athletics at JAC. It covers training, our calendar of events, programs, Senior Strive, Athletics West State Events, and the trophies awarded at the end of each season. Please take the time to read it."
+    }
+  ],
+  "docs": [
+    {
+      "title": "2025-26 Parent Information Handbook",
+      "file": "assets/files/2025-26-parent-information-handbook.pdf"
+    },
+    {
+      "title": "New Parent & Athlete Starter Guide",
+      "file": "assets/files/new-parent-and-athlete-starter-guide.pdf"
+    },
+    {
+      "title": "New Parent Saturday Checklist",
+      "file": "assets/files/new-parent-saturday-checklist.pdf"
+    }
+  ]
+}

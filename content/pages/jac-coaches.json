@@ -1,0 +1,116 @@
+{
+  "title": "Our coaches",
+  "slug": "jac-coaches",
+  "section": "season",
+  "order": 6,
+  "summary": "Meet our age group coaches and specialist event coaches.",
+  "keywords": "coaches coach coaching staff specialist sprints hurdles javelin high jump discus shot put long jump triple jump middle distance cross country",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Thank you to all our coaches, who generously give their time and knowledge to develop our young — and not so young — athletes. Our pre-season Coach the Coaches day, run with Athletics West, helps coaches and parent volunteers build skills that flow on to every age group."
+    },
+    {
+      "type": "paragraph",
+      "text": "Alongside our age group coaches we have well-qualified specialist coaches with vast experience coaching athletes to state, national and international level. All coaches are encouraged to stay current through Athletics Australia and World Athletics e-learning, and we work closely with Athletics West and the WA Athletics Officials Club."
+    },
+    {
+      "type": "heading",
+      "text": "Age group coaches"
+    },
+    {
+      "type": "coaches",
+      "people": [
+        {
+          "name": "Natalie",
+          "role": "Under 7 Girls"
+        },
+        {
+          "name": "Natalie",
+          "role": "Under 7 Boys"
+        },
+        {
+          "name": "Ligia",
+          "role": "Under 8 Girls"
+        },
+        {
+          "name": "Louise",
+          "role": "Under 8 Boys"
+        },
+        {
+          "name": "Leigh & Tracey",
+          "role": "Under 9 Girls"
+        },
+        {
+          "name": "Frans",
+          "role": "Under 9 Boys"
+        },
+        {
+          "name": "Kyran & Erin",
+          "role": "Under 10 Girls"
+        },
+        {
+          "name": "Jessica",
+          "role": "Under 10 Boys"
+        },
+        {
+          "name": "Ligia & Kara",
+          "role": "Under 11 Girls"
+        },
+        {
+          "name": "Lilly & Nicole",
+          "role": "Under 11 Boys"
+        },
+        {
+          "name": "Michael",
+          "role": "Under 12 Girls"
+        },
+        {
+          "name": "Luke",
+          "role": "Under 12 Boys"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Specialist event coaches"
+    },
+    {
+      "type": "coaches",
+      "people": [
+        {
+          "name": "Rob",
+          "role": "Cross Country & Middle Distance"
+        },
+        {
+          "name": "Allana",
+          "role": "Shot Put & Discus"
+        },
+        {
+          "name": "Alyssa",
+          "role": "High Jump"
+        },
+        {
+          "name": "Kristy",
+          "role": "Javelin"
+        },
+        {
+          "name": "Callum",
+          "role": "Long Jump & Triple Jump"
+        },
+        {
+          "name": "Rob",
+          "role": "Senior Sprints"
+        },
+        {
+          "name": "John",
+          "role": "Junior Sprints & Hurdles"
+        },
+        {
+          "name": "John",
+          "role": "Senior Hurdles"
+        }
+      ]
+    }
+  ]
+}

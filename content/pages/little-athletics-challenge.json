@@ -1,0 +1,70 @@
+{
+  "title": "Little Athletics Challenge",
+  "slug": "little-athletics-challenge",
+  "section": "competitions",
+  "order": 7,
+  "summary": "The Coles Little Athletics WA Challenge, for Under 7 to Under 12 athletes who are nominated or qualified.",
+  "keywords": "coles little athletics wa challenge qualification standards under 7 8 9 10 11 12 junior challenge",
+  "event": true,
+  "state": true,
+  "date": "2027-01-30",
+  "when": "Sat 30 & Sun 31 January 2027",
+  "where": "WA Athletics Stadium",
+  "body": [
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Saturday 30 & Sunday 31 January 2027"
+        },
+        {
+          "label": "Location",
+          "value": "WA Athletics Stadium"
+        },
+        {
+          "label": "Entry",
+          "value": "Under 7 to Under 12, nominated or qualified (Under 9 to Under 12 qualify by meeting the Athletics West entry standards)"
+        },
+        {
+          "label": "Entries",
+          "value": "Dates to be confirmed by Athletics West — check the Event Page closer to the time"
+        },
+        {
+          "label": "Team Manager",
+          "value": "Nicole — 0478 601 653"
+        },
+        {
+          "label": "Find us",
+          "value": "On the hill near the 1500m start line — come and cheer!"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Event caps (over 2 days)"
+    },
+    {
+      "type": "table",
+      "rows": "Age group | Max events\nUnder 9 | 4\nUnder 10 – Under 11 | 5\nUnder 12 | 6"
+    }
+  ],
+  "docs": [
+    {
+      "title": "Event Page",
+      "file": "https://www.athleticswest.com.au/events/330188"
+    },
+    {
+      "title": "Qualification Standards",
+      "file": "https://cdn.revolutionise.com.au/cups/waathletics/files/pqy5tgqoghtcq8yq.pdf"
+    },
+    {
+      "title": "Rules of Competition",
+      "file": "https://cdn.revolutionise.com.au/cups/waathletics/files/b8ydgomoqzsvtu8h.pdf"
+    },
+    {
+      "title": "Information Book",
+      "file": "assets/files/information-book-2.pdf"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Rules & Regulations",
+  "slug": "rules-and-regulations",
+  "section": "competitions",
+  "order": 9,
+  "summary": "Competition rules from Athletics West and World Athletics.",
+  "keywords": "rules regulations competition rules shoe rules world athletics book of rules",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "These documents are published by Athletics West and World Athletics."
+    }
+  ],
+  "docs": [
+    {
+      "title": "WA Rules of Competition",
+      "file": "https://cdn.revolutionise.com.au/cups/waathletics/files/qykvzr74uqpsatbz.pdf"
+    },
+    {
+      "title": "STRIVE Rules of Competition",
+      "file": "https://cdn.revolutionise.com.au/cups/waathletics/files/0deociz5sllcusef.pdf"
+    },
+    {
+      "title": "Winter Series Rules",
+      "file": "https://cdn.revolutionise.com.au/cups/waathletics/files/6oqzwftbimkaps6x.pdf"
+    },
+    {
+      "title": "U20/Open Shoe Rules",
+      "file": "https://cdn.revolutionise.com.au/cups/waathletics/files/laju0rvlb9fekjrl.pdf"
+    },
+    {
+      "title": "World Athletics Rules",
+      "file": "https://worldathletics.org/about-iaaf/documents/book-of-rules"
+    },
+    {
+      "title": "Athletics West",
+      "file": "https://www.athleticswest.com.au/"
+    },
+    {
+      "title": "Athletics Australia",
+      "file": "https://www.athletics.com.au/"
+    }
+  ]
+}

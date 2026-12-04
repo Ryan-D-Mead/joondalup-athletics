@@ -1,0 +1,42 @@
+{
+  "title": "Centre Training",
+  "slug": "training",
+  "section": "season",
+  "order": 5,
+  "summary": "Age group training for U7–U12 and specialist event training for U13 to Open. Training starts Monday 14 September 2026.",
+  "keywords": "training schedule times when where specialist coaching age group sessions monday",
+  "image": "assets/img/671eed_f414c4e8901340398044abecbcb73d01_mv2_jpg.jpg",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Training at the club starts **Monday 14 September 2026 at Arena Joondalup**. Any changes to the advertised schedule will be clearly communicated to members."
+    },
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "Age group training",
+          "value": "Under 7 to Under 12"
+        },
+        {
+          "label": "Specialist training",
+          "value": "Under 13 to Open, plus limited sessions for Under 10 to Under 12. Designed for experienced and advanced athletes, not beginners."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Because of numbers we can’t offer specialist sessions for Under 7 to Under 9."
+    }
+  ],
+  "docs": [
+    {
+      "title": "Age Group Training Schedule",
+      "file": "assets/files/age-group-training-schedule.pdf"
+    },
+    {
+      "title": "Event Training Schedule",
+      "file": "assets/files/event-training-schedule.pdf"
+    }
+  ]
+}

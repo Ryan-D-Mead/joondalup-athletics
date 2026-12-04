@@ -1,0 +1,59 @@
+{
+  "title": "State Combined Events",
+  "slug": "state-combined",
+  "section": "competitions",
+  "order": 5,
+  "summary": "Multi-event championships. Qualifier for the Australian Combined Events and World U20s.",
+  "keywords": "state combined multi events heptathlon decathlon pentathlon",
+  "event": true,
+  "state": true,
+  "date": "2026-11-21",
+  "when": "Sat 21 & Sun 22 November 2026",
+  "where": "WA Athletics Stadium",
+  "body": [
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Saturday 21 & Sunday 22 November 2026"
+        },
+        {
+          "label": "Location",
+          "value": "WA Athletics Stadium"
+        },
+        {
+          "label": "Entry",
+          "value": "Under 12 to Open, by nomination (events by age group as shown below)"
+        },
+        {
+          "label": "Qualification",
+          "value": "None required"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "image": "assets/img/1b5b6c_c4eb77d196e94f4a864671252f47c2e5_mv2_png.png",
+      "alt": "Combined events by age group"
+    },
+    {
+      "type": "heading",
+      "text": "National progression"
+    },
+    {
+      "type": "paragraph",
+      "text": "A chance to qualify for the Australian Combined Event Championships (Under 15 to Open), and a qualifying event for the World Under 20 Championships."
+    }
+  ],
+  "docs": [
+    {
+      "title": "Rules of Competition",
+      "file": "https://cdn.revolutionise.com.au/cups/waathletics/files/6ultujcxp8qveklw.pdf"
+    },
+    {
+      "title": "Event Page",
+      "file": "https://www.athleticswest.com.au/events/308654"
+    }
+  ]
+}

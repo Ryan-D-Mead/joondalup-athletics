@@ -1,0 +1,28 @@
+{
+  "title": "The Joondalup Journal",
+  "slug": "newsletters",
+  "section": "club",
+  "order": 7,
+  "summary": "Our newsletter for member families: events, achievements, rosters, programs, training changes and fundraising.",
+  "keywords": "newsletter journal joondalup journal weekly news issue",
+  "special": "journal",
+  "season": "2026-27",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "The Joondalup Journal is our newsletter for member families, and it is emailed to all members. This season’s issues are also posted here."
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "Upcoming events",
+        "Athlete achievements",
+        "Weekly rosters and programs",
+        "Training changes",
+        "Fundraising events",
+        "Senior Strive events",
+        "General information"
+      ]
+    }
+  ]
+}

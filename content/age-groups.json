@@ -1,0 +1,122 @@
+{
+  "groups": [
+    {
+      "code": "U7",
+      "spec": "assets/files/under-7-events.pdf",
+      "coachGirls": "Natalie",
+      "coachBoys": "Natalie",
+      "fbGirls": "1574810287698184",
+      "fbBoys": "1537563244718170"
+    },
+    {
+      "code": "U8",
+      "spec": "assets/files/under-8-events.pdf",
+      "coachGirls": "Ligia",
+      "coachBoys": "Louise",
+      "fbGirls": "1469074870899249",
+      "fbBoys": "759589963599907"
+    },
+    {
+      "code": "U9",
+      "spec": "assets/files/under-9-events.pdf",
+      "coachGirls": "Leigh & Tracey",
+      "coachBoys": "Frans",
+      "fbGirls": "516555081022157",
+      "fbBoys": "825483043078917"
+    },
+    {
+      "code": "U10",
+      "spec": "assets/files/under-10-events.pdf",
+      "coachGirls": "Kyran & Erin",
+      "coachBoys": "Jessica",
+      "fbGirls": "493501863606312",
+      "fbBoys": "1328882077951067"
+    },
+    {
+      "code": "U11",
+      "spec": "assets/files/under-11-events.pdf",
+      "coachGirls": "Ligia & Kara",
+      "coachBoys": "Lilly & Nicole",
+      "fbGirls": "1037123171209644",
+      "fbBoys": "1874241402981695"
+    },
+    {
+      "code": "U12",
+      "spec": "assets/files/under-12-events.pdf",
+      "coachGirls": "Michael",
+      "coachBoys": "Luke",
+      "fbGirls": "2084172952016313",
+      "fbBoys": "1262495861857999"
+    },
+    {
+      "code": "U13",
+      "spec": "assets/files/under-13-events.pdf",
+      "fbGirls": "3006033029665747",
+      "fbBoys": "1455239005267120"
+    },
+    {
+      "code": "U14",
+      "spec": "assets/files/under-14-events.pdf",
+      "fbGirls": "366608029879839",
+      "fbBoys": "1977236949384829"
+    },
+    {
+      "code": "U15",
+      "spec": "assets/files/under-15-events.pdf",
+      "fbGirls": "793296336582139",
+      "fbBoys": "1462233311768531"
+    },
+    {
+      "code": "U16",
+      "spec": "assets/files/under-16-events.pdf",
+      "fbGirls": "793296336582139",
+      "fbBoys": "1462233311768531"
+    },
+    {
+      "code": "U17",
+      "spec": "assets/files/under-17-events.pdf",
+      "fbGirls": "793296336582139",
+      "fbBoys": "1462233311768531"
+    },
+    {
+      "code": "U18",
+      "spec": "assets/files/under-18-events.pdf",
+      "fbGirls": "793296336582139",
+      "fbBoys": "1462233311768531"
+    }
+  ],
+  "eventGroups": [
+    {
+      "name": "U10 to U11 Sprints & Hurdles",
+      "fb": "474129402264834"
+    },
+    {
+      "name": "U12 to Open Sprints & Hurdles",
+      "fb": "497964396448192"
+    },
+    {
+      "name": "U10 to Open Middle Distance",
+      "fb": "303804822811303"
+    },
+    {
+      "name": "U10 to Open High Jump",
+      "fb": "549389337442026"
+    },
+    {
+      "name": "U10 to Open Long & Triple Jump",
+      "fb": "1224866631887187"
+    },
+    {
+      "name": "U10 to Open Discus & Shot Put",
+      "fb": "388577410746680"
+    },
+    {
+      "name": "U12 to Open Javelin",
+      "fb": "1903543243458044"
+    },
+    {
+      "name": "Winter Cross Country",
+      "fb": "1630457540910544"
+    }
+  ]
+}

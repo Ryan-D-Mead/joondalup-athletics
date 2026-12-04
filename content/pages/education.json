@@ -1,0 +1,48 @@
+{
+  "title": "Coach & officials education",
+  "slug": "education",
+  "section": "club",
+  "order": 10,
+  "summary": "Free resources and pathways to get involved as a coach or official.",
+  "keywords": "education coach coaching officials officiating volunteer course e-learning training courses",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "There are plenty of resources for volunteers who want to get into coaching and officiating — from club age group coaching to officiating at the top level, with education, mentoring and support from Centres and Athletics West. World Athletics also offers e-learning on the latest rules and techniques."
+    },
+    {
+      "type": "paragraph",
+      "text": "We’d love more parents and volunteers to help coordinate and officiate at Saturday competitions and share the athletics journey with their children. Support is always provided and it’s surprisingly easy. As we tell the kids — **don’t be afraid, have a go, you might actually enjoy it!**"
+    }
+  ],
+  "docs": [
+    {
+      "title": "Become a coach (Athletics West)",
+      "file": "https://www.athleticswest.com.au/coaches/become-a-coach"
+    },
+    {
+      "title": "Coach Hub (Athletics West)",
+      "file": "https://www.athleticswest.com.au/coaches/coach-hub"
+    },
+    {
+      "title": "World Athletics E-Learning",
+      "file": "https://elearning.worldathletics.org/"
+    },
+    {
+      "title": "Officiating (Athletics West)",
+      "file": "https://www.athleticswest.com.au/get-started/officiating/"
+    },
+    {
+      "title": "Officials Resources",
+      "file": "https://www.athleticswest.com.au/officials/officials-resources"
+    },
+    {
+      "title": "WA Athletics Officials Club",
+      "file": "https://waathleticsofficials.weebly.com/"
+    },
+    {
+      "title": "Little Athletics officiating videos",
+      "file": "https://www.littleathletics.com.au/education-training/video-resources/officiating-video-resouces/"
+    }
+  ]
+}

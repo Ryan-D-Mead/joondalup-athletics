@@ -1,0 +1,80 @@
+{
+  "title": "Event Specifications",
+  "slug": "events-per-age-group",
+  "section": "season",
+  "order": 3,
+  "summary": "Which events each age group can compete in at Centre, State and National level.",
+  "keywords": "event specifications specs which events age group hurdles heights implement weights distances",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Athletics West offers different events depending on age. Choose an age group below to see what your athlete can compete in at State and National level. Not sure? [Contact us](#/contact)."
+    }
+  ],
+  "docs": [
+    {
+      "title": "Under 7 events",
+      "file": "assets/files/under-7-events.pdf"
+    },
+    {
+      "title": "Under 8 events",
+      "file": "assets/files/under-8-events.pdf"
+    },
+    {
+      "title": "Under 9 events",
+      "file": "assets/files/under-9-events.pdf"
+    },
+    {
+      "title": "Under 10 events",
+      "file": "assets/files/under-10-events.pdf"
+    },
+    {
+      "title": "Under 11 events",
+      "file": "assets/files/under-11-events.pdf"
+    },
+    {
+      "title": "Under 12 events",
+      "file": "assets/files/under-12-events.pdf"
+    },
+    {
+      "title": "Under 13 events",
+      "file": "assets/files/under-13-events.pdf"
+    },
+    {
+      "title": "Under 14 events",
+      "file": "assets/files/under-14-events.pdf"
+    },
+    {
+      "title": "Under 15 events",
+      "file": "assets/files/under-15-events.pdf"
+    },
+    {
+      "title": "Under 16 events",
+      "file": "assets/files/under-16-events.pdf"
+    },
+    {
+      "title": "Under 17 events",
+      "file": "assets/files/under-17-events.pdf"
+    },
+    {
+      "title": "Under 18 events",
+      "file": "assets/files/under-18-events.pdf"
+    },
+    {
+      "title": "2026-27 Little Athletics Specifications",
+      "file": "assets/files/2026-27-little-athletics-specifications.pdf"
+    },
+    {
+      "title": "2026-27 U20, Senior & Masters Specifications",
+      "file": "assets/files/2026-27-u20-senior-and-masters-specifications.pdf"
+    },
+    {
+      "title": "2026-27 Junior Athlete Track Specifications",
+      "file": "assets/files/2026-27-junior-athlete-track-specifications.pdf"
+    },
+    {
+      "title": "2026-27 Junior Athlete Field Specifications",
+      "file": "assets/files/2026-27-junior-athlete-field-specifications.pdf"
+    }
+  ]
+}

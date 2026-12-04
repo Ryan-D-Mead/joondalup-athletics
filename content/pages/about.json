@@ -1,0 +1,95 @@
+{
+  "title": "About us",
+  "slug": "about",
+  "section": "club",
+  "order": 1,
+  "summary": "Athletics in Joondalup since 1992 — respect, fun and family.",
+  "keywords": "about vision values mission club history since 1992 respect fun family",
+  "image": "assets/img/671eed_3b4d16bf3f6740dc8d055958097b7fd2_mv2_jpg.jpg",
+  "body": [
+    {
+      "type": "quote",
+      "text": "Excellence in Athletics"
+    },
+    {
+      "type": "paragraph",
+      "text": "Joondalup Athletics Centre has provided athletics training and coaching to athletes aged 6 and above since 1992. Our mission is to inspire and guide young athletes to reach their full potential, while challenging them and building resilience. Join our community and come on the journey with your children — they’ll grow in confidence, be challenged and make great friendships."
+    },
+    {
+      "type": "heading",
+      "text": "Our vision and values"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are committed to an inclusive and welcoming environment for all. We promote positive leadership, creativity, passion for our sport and respect in everything we do, and we aim to provide a safe, positive learning environment that prepares athletes for success on and off the field."
+    },
+    {
+      "type": "heading",
+      "text": "Building a club"
+    },
+    {
+      "type": "paragraph",
+      "text": "There’s nothing more enjoyable for a parent than seeing their kids having fun. Our aim is to build strong, resilient, well-rounded athletes. We are about respect, fun and family, using fitness as the catalyst for a wonderful club."
+    },
+    {
+      "type": "heading",
+      "text": "Together we can grow"
+    },
+    {
+      "type": "paragraph",
+      "text": "Respect for self and others is at the heart of our club. Your kids will learn to challenge themselves — sometimes it will be uncomfortable — and find the inner drive to perform when things are hard. Together we’ll help them on their journey."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our parent volunteers and qualified coaches are always happy to share their knowledge, answer questions and inspire you to reach your potential."
+    },
+    {
+      "type": "photos",
+      "photos": [
+        {
+          "image": "assets/img/671eed_32f7bf755b6a48f892245a32f8fcc5dd_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_3aa076501c1940af86ad70a2dcb7abbb_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_784779ff4070433dba65b3cab1c24ce8_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_43ca2d88e393407c9dc45815b8b94fb0_mv2_jpg.jpg",
+          "caption": "Bring a friend"
+        },
+        {
+          "image": "assets/img/671eed_f6c389931a5a4ff183660bda724ff673_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_87acd3c92fee4e8c99c006c102eec018_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_b220ad3b123847cf8e9cbe27c6897031_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_ca25e7d1f85d4e55854fdb8d77c58ccd_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_70cc055158ab44968ad470e2c70866f4_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_484980dcfb40468884f6cf700764140a_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_f46d0e949c1344e7a57315fcbc670b9c_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_3b0077a435c640039d5f598265a32432_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/a3c153_20122b9a32cc4e9a9faca835b9f82d14_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/a3c153_bbf1019446e34069a3b96c18f172e810_mv2_jpg.jpg"
+        }
+      ]
+    }
+  ]
+}

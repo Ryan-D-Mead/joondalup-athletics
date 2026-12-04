@@ -1,0 +1,211 @@
+{
+  "sponsors": [
+    {
+      "name": "Fox Mortgages",
+      "slug": "fox-mortgages",
+      "tier": "Gold",
+      "url": "https://foxmortgages.com.au/",
+      "logo": "assets/img/1b5b6c_b6e639ee535c46ba9de47e716ddce80c_mv2_jpeg.jpg",
+      "tagline": "Your local Joondalup mortgage and finance broker",
+      "about": [
+        "Fox Mortgage Services is a team of Perth-based finance and mortgage brokers, working from their Joondalup office and helping clients right across the Perth metro area. Paul set up the business in 2016 after a career as a bank manager and in premium banking.",
+        "With access to more than 30 lenders and hundreds of loan products, the team compares your options rather than offering a single bank’s products. For home loans, their service costs you nothing because the lender pays them.",
+        "Fox Mortgage Services are proud supporters of the local community. Alongside Joondalup Athletics, they back Yanchep United Football Club, the Joondalup Business Association and Solaris Cancer Care."
+      ],
+      "services": [
+        "Home loans",
+        "First home buyers",
+        "Refinancing",
+        "Investment property loans",
+        "Loans for professionals",
+        "Vehicle finance",
+        "Business loans",
+        "Equipment finance",
+        "Commercial loans",
+        "Financial planning"
+      ],
+      "highlights": [
+        {
+          "title": "Experience",
+          "text": "Over 40 years of banking experience"
+        },
+        {
+          "title": "Choice",
+          "text": "Access to more than 30 lenders"
+        },
+        {
+          "title": "Flexible",
+          "text": "Weekday, evening and Saturday appointments, in person or on Zoom"
+        }
+      ],
+      "contact": [
+        {
+          "label": "Phone",
+          "value": "08 9304 9682",
+          "link": "tel:0893049682"
+        },
+        {
+          "label": "Email",
+          "value": "admin@foxmortgages.com.au",
+          "link": "mailto:admin@foxmortgages.com.au"
+        },
+        {
+          "label": "Office",
+          "value": "4/53 Davidson Terrace, Joondalup WA 6027 (entrance on Boas Avenue)"
+        },
+        {
+          "label": "Hours",
+          "value": "Mon–Thu 8am–8pm · Fri 8am–5pm · Saturday by appointment"
+        }
+      ],
+      "ctaLabel": "Book a free appointment",
+      "ctaLink": "https://foxmortgages.com.au/contact/"
+    },
+    {
+      "name": "Jays Doors",
+      "slug": "jays-doors",
+      "tier": "Gold",
+      "url": "https://jaysdoors.com.au/",
+      "logo": "assets/img/1b5b6c_ddf6b64a26964e2d87f122f8406046fd_mv2_jpg.jpg",
+      "tagline": "Interior and exterior doors, screens and hardware since 1977",
+      "about": [
+        "Jay’s Doors is an Australian family-owned and operated business that has been servicing builders since 1977. From their Balcatta showroom they supply a huge range of interior and exterior doors, from traditional to contemporary designs, as well as custom-made solutions.",
+        "With more than 45 years in the industry and partnerships with custom manufacturers and suppliers built over decades, the team offers tailored advice from your first visit through to the final fit, including professional installation.",
+        "Renovating or building? Whatever your style or budget, they’ll help you find the right doors for your home."
+      ],
+      "services": [
+        "Interior doors",
+        "Exterior and entry doors",
+        "Shoji screens",
+        "Door furniture and hardware",
+        "Door systems",
+        "Custom-made doors",
+        "Professional installation"
+      ],
+      "highlights": [
+        {
+          "title": "Family owned",
+          "text": "Australian family business since 1977"
+        },
+        {
+          "title": "Experience",
+          "text": "More than 45 years in the industry"
+        },
+        {
+          "title": "Free quotes",
+          "text": "Get in touch and they’ll quote your project"
+        }
+      ],
+      "contact": [
+        {
+          "label": "Phone",
+          "value": "08 9345 3207",
+          "link": "tel:0893453207"
+        },
+        {
+          "label": "Email",
+          "value": "info@jaysdoors.com.au",
+          "link": "mailto:info@jaysdoors.com.au"
+        },
+        {
+          "label": "Showroom",
+          "value": "Cnr Stretton Place & Abrams Street, Balcatta WA 6021"
+        },
+        {
+          "label": "Hours",
+          "value": "Monday to Friday, 7.30am–4.30pm"
+        }
+      ],
+      "ctaLabel": "Request a free quote",
+      "ctaLink": "https://jaysdoors.com.au/contact-us/"
+    },
+    {
+      "name": "Lead Social",
+      "slug": "lead-social",
+      "tier": "Gold",
+      "url": "https://www.leadsocial.com.au/",
+      "logo": "assets/img/lead-social.png",
+      "tagline": "Marketing, websites and branding for property and service businesses",
+      "about": [
+        "Lead Social is a Perth marketing agency founded by Ryan Mead, a JAC parent whose daughters Marli and Lottie compete with the club. Ryan designed and built this website so Joondalup Athletics has a home online that properly showcases the success of the club. It’s built for speed and ease of use, so every parent can quickly find what they need.",
+        "Lead Social specialises in property: building brokers, investment property specialists, buyers agents and new home consultants. They build a complete client acquisition system inside the business, including Meta and Google advertising, landing pages, CRM and follow-up, and video content that makes the owner the trusted face of their market. Every lead is tracked from first click to settled deal.",
+        "The same approach works for mortgage brokers and other service-based businesses. Lead Social also designs and builds websites, handles rebrands, and works with business owners as an outsourced CMO: running marketing strategy, the plan and the team, without the cost of a full-time marketing executive."
+      ],
+      "services": [
+        "Lead generation for property specialists",
+        "Marketing for mortgage brokers",
+        "Marketing for service-based businesses",
+        "Outsourced CMO",
+        "Website design and builds",
+        "Rebrands",
+        "Meta and Google advertising",
+        "Landing pages and funnels",
+        "CRM, automation and follow-up",
+        "Video content and social media"
+      ],
+      "highlights": [
+        {
+          "title": "Yours to keep",
+          "text": "Everything is built in your own accounts"
+        },
+        {
+          "title": "Clear reporting",
+          "text": "Weekly updates and monthly deal reviews in plain English"
+        },
+        {
+          "title": "Long-term",
+          "text": "Clients stay for years, the longest for 30 months"
+        }
+      ],
+      "contact": [
+        {
+          "label": "Website",
+          "value": "leadsocial.com.au",
+          "link": "https://www.leadsocial.com.au/"
+        },
+        {
+          "label": "Based in",
+          "value": "Perth, Western Australia"
+        }
+      ],
+      "ctaLabel": "Book a call",
+      "ctaLink": "https://www.leadsocial.com.au/#book"
+    },
+    {
+      "name": "Scope Orthodontics",
+      "tier": "Silver",
+      "url": "https://www.scopeorthodontics.com.au/",
+      "logo": "assets/img/1b5b6c_5ae2fe09fa9b40fc862a37ba6c543f07_mv2_png.png"
+    },
+    {
+      "name": "Intell Electrics",
+      "tier": "Silver",
+      "url": "https://www.intellelectrics.com.au/",
+      "logo": "assets/img/1b5b6c_2810da37987943dba4e7ad56ce385148_mv2_png.jpg"
+    },
+    {
+      "name": "Star Ceilings & Walls (WA)",
+      "tier": "Silver",
+      "url": "https://www.starceilings.com.au/",
+      "logo": "assets/img/1b5b6c_7cde54233b894b2d992f43339abacf66_mv2_jpg.jpg"
+    },
+    {
+      "name": "Termico Pest Management",
+      "tier": "Silver",
+      "url": "https://www.termicopestmanagement.com.au/",
+      "logo": "assets/img/1b5b6c_976f93cab72c435cb561df0e9360864d_mv2_jpg.jpg"
+    },
+    {
+      "name": "KinderPark Early Learning",
+      "tier": "Silver",
+      "url": "https://kinderpark.com.au/currambine/",
+      "logo": "assets/img/1b5b6c_a83f12c12d2e4966a1a0101a184c63f7_mv2_png.png"
+    },
+    {
+      "name": "Keep On Running",
+      "tier": "Silver",
+      "url": "https://www.keeponrunning.com.au/",
+      "logo": "assets/img/671eed_b09c7d2d8ba94203871e346b71f6201b_mv2_png.png"
+    }
+  ]
+}

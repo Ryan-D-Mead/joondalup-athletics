@@ -1,0 +1,103 @@
+{
+  "title": "Uniforms",
+  "slug": "uniforms",
+  "section": "join",
+  "order": 5,
+  "summary": "What to wear on competition day, bib rules and which uniforms suit each membership.",
+  "keywords": "uniform singlet polo crop top black shorts skins skorts bib number pins spikes spike licence closed shoes what to wear",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Competition uniform with numbers attached must be worn at all Centre and State competitions."
+    },
+    {
+      "type": "heading",
+      "text": "What to wear"
+    },
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "Little Athletics & Junior members",
+          "value": "JAC Singlet or JAC Polo, plus closed-in shoes. U12 to U18 athletes can apply for a Spike Licence for certain events."
+        },
+        {
+          "label": "Senior members",
+          "value": "JAC Singlet, JAC Polo, Senior Singlet or Crop Top, plus closed-in shoes. Spikes allowed for certain events."
+        },
+        {
+          "label": "Bottoms",
+          "value": "Plain black skins, skorts or shorts. Any logo must be no bigger than a matchbox."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Bibs"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "Every registered member receives 1 bib at the start of each season.",
+        "Collect bibs at Pack Collection Day on 3 October — once fees are fully paid.",
+        "Pin bibs to the front of the uniform with at least 4 pins."
+      ]
+    },
+    {
+      "type": "photos",
+      "photos": [
+        {
+          "image": "assets/img/671eed_65b4bd1409e54dc6b3a08425ceb86860_mv2_jpg.jpg",
+          "caption": "JAC Polo"
+        },
+        {
+          "image": "assets/img/671eed_3c0eb37fe77940b7822749940c350e9c_mv2_png.jpg",
+          "caption": "JAC Singlet"
+        },
+        {
+          "image": "assets/img/671eed_f5003bbdd3724912a62095af88faa83d_mv2_png.png",
+          "caption": "Senior Crop Top"
+        },
+        {
+          "image": "assets/img/671eed_914fcd585b9345ef8b1ccf5343687653_mv2_png.png",
+          "caption": "Senior Singlet"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Our athletes in uniform"
+    },
+    {
+      "type": "photos",
+      "photos": [
+        {
+          "image": "assets/img/671eed_a79e5b35c16a4ffbb5237e7d9b020ee0_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_8bb07b861e764efb8025140aaed6b586_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_1c8e6a9e21f64f268fef07f607f4e350_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_0132081b903c40dd8281368c6cf32b5d_mv2_jpg.jpg"
+        }
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "title": "Uniform Policy",
+      "file": "assets/files/uniform-policy.pdf"
+    },
+    {
+      "title": "Spike Shoes Licence",
+      "file": "assets/files/spike-shoes-licence.pdf"
+    },
+    {
+      "title": "Buy uniforms in the club shop",
+      "file": "#/shop"
+    }
+  ]
+}

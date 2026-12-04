@@ -1,0 +1,84 @@
+{
+  "title": "Policies",
+  "slug": "policies",
+  "section": "club",
+  "order": 6,
+  "summary": "Our constitution and every club policy. All members agree to these when they register.",
+  "keywords": "policies policy constitution code of conduct refund safeguarding children photographing heat hydration life member centre captain awards recognition disclaimer",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Our policies and procedures support good governance of the Centre. Everyone agrees to them when signing up, so please make sure you and your family are familiar with them."
+    }
+  ],
+  "docs": [
+    {
+      "title": "JAC Constitution",
+      "file": "assets/files/jac-constitution.pdf"
+    },
+    {
+      "title": "Code of Conduct",
+      "file": "assets/files/code-of-conduct.pdf"
+    },
+    {
+      "title": "Refund Policy",
+      "file": "assets/files/refund-policy.pdf"
+    },
+    {
+      "title": "Safeguarding Children Policy",
+      "file": "assets/files/safeguarding-children-policy.pdf"
+    },
+    {
+      "title": "Photographing Children Policy",
+      "file": "assets/files/photographing-children-policy.pdf"
+    },
+    {
+      "title": "Heat & Hydration Policy",
+      "file": "assets/files/heat-and-hydration-policy.pdf"
+    },
+    {
+      "title": "Parent Disclaimer",
+      "file": "assets/files/parent-disclaimer.pdf"
+    },
+    {
+      "title": "Roster Policy",
+      "file": "assets/files/roster-policy-2.pdf"
+    },
+    {
+      "title": "Uniform Policy",
+      "file": "assets/files/uniform-policy.pdf"
+    },
+    {
+      "title": "Spike Shoes Licence",
+      "file": "assets/files/spike-shoes-licence.pdf"
+    },
+    {
+      "title": "Centre Championship Policy",
+      "file": "assets/files/centre-championship-policy-2.pdf"
+    },
+    {
+      "title": "Track & Field Relay Policy",
+      "file": "assets/files/track-and-field-relay-policy.pdf"
+    },
+    {
+      "title": "Centre Record Policy",
+      "file": "assets/files/centre-record-policy.pdf"
+    },
+    {
+      "title": "Centre Captain Policy",
+      "file": "assets/files/centre-captain-policy.pdf"
+    },
+    {
+      "title": "Awards & Recognition Policy",
+      "file": "assets/files/awards-and-recognition-policy.pdf"
+    },
+    {
+      "title": "Life Member Policy",
+      "file": "assets/files/life-member-policy.pdf"
+    },
+    {
+      "title": "Athletics West Policies",
+      "file": "https://www.athleticswest.com.au/about/information-hub"
+    }
+  ]
+}

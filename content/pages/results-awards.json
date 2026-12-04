@@ -1,0 +1,82 @@
+{
+  "title": "Results",
+  "slug": "results-awards",
+  "section": "results",
+  "order": 1,
+  "summary": "This season’s results on Results HQ, State results on Athletics West, and where to find weekly awards, records and past seasons.",
+  "keywords": "results results hq pb personal best age champion points multi day this season",
+  "actions": [
+    {
+      "label": "Open Results HQ",
+      "link": "https://www.resultshq.com.au/login",
+      "primary": true
+    },
+    {
+      "label": "Historical results",
+      "link": "#/historical-results"
+    }
+  ],
+  "body": [
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "JAC competitions",
+          "value": "Log in to **Results HQ** — your athletes’ results show on the home screen. For more detail open “Results” and choose the date, age and gender. We’re volunteer-run, so results can sometimes take a little while."
+        },
+        {
+          "label": "State events",
+          "value": "State Championships, State Relays, State Combined and more are on the Athletics West results page. Individual results may also appear in Results HQ."
+        },
+        {
+          "label": "Weekly awards & records",
+          "value": "Each week’s award winners and new centre records are on [Weekly awards & records](#/weekly-awards)."
+        },
+        {
+          "label": "Awards nights",
+          "value": "Junior and senior award winners and photos are on [Awards nights](#/awards-nights)."
+        },
+        {
+          "label": "Past seasons",
+          "value": "Results from previous seasons are kept on [Historical results](#/historical-results)."
+        }
+      ]
+    },
+    {
+      "type": "photos",
+      "photos": [
+        {
+          "image": "assets/img/671eed_2926c415c88f490ca81ea56493090395_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_944b4d6cc5b94da397f3582877c98324_mv2_png.png"
+        },
+        {
+          "image": "assets/img/671eed_832680e6911f42ce8974dce2465553a9_mv2_jpg.jpg"
+        }
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "title": "Results HQ (JAC competitions)",
+      "file": "http://www.resultshq.com.au"
+    },
+    {
+      "title": "Athletics West Results",
+      "file": "https://www.athleticswest.com.au/results"
+    },
+    {
+      "title": "PB Totals",
+      "file": "assets/files/pb-totals.pdf"
+    },
+    {
+      "title": "Age Champion Points",
+      "file": "assets/files/age-champion-points.pdf"
+    },
+    {
+      "title": "Historical results (past seasons)",
+      "file": "#/historical-results"
+    }
+  ]
+}

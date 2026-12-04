@@ -1,0 +1,25 @@
+{
+  "title": "Our uniform design",
+  "slug": "our-uniform",
+  "section": "club",
+  "order": 4,
+  "summary": "The story behind our Aboriginal uniform artwork of Lake Joondalup by Kevin Bynder.",
+  "keywords": "uniform design aboriginal artwork kevin bynder lake joondalup 30th anniversary joondi songlines",
+  "image": "assets/img/671eed_e78d2dc94dfe4643820327a39cbd9ac5_mv2_png.jpg",
+  "imageAlt": "Aboriginal artwork of Lake Joondalup by Kevin Bynder",
+  "imageFull": true,
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "We believe in recognising the traditional owners of the land where we train and compete. As a major part of our 30th anniversary, our uniforms now include an original Aboriginal design by **Kevin Bynder**, showing Lake Joondalup. We are privileged to share his explanation of the artwork."
+    },
+    {
+      "type": "paragraph",
+      "text": "The word *Joondi* is the hairpiece worn by Aboriginal women — the Joondi can be seen inside the lake. The large circle represents Joondalup Athletics Centre. The U shapes facing up around it are women and girls; those facing down are men and boys. The top circle represents disabilities, shown by lines through the U shapes. The two bottom circles represent winter and summer athletics, and the white pathways connect them all to the club."
+    },
+    {
+      "type": "paragraph",
+      "text": "Around Lake Joondalup are the tribes who lived, ate and sheltered there all year round. The pathways connecting each tribe are songlines, created by ancestors and followed by every generation, showing where to find food, water and shelter. At top left are the tribes who came to shelter at the lake during Makuru and Djilba (June to September), trading food, weapons and ochre. On the left are the beaches where tribes gathered during Birak and Bumuru. The hills at bottom right are the Darling Range — the Waagyl (Rainbow Serpent), our creator, who also formed Lake Joondalup."
+    }
+  ]
+}

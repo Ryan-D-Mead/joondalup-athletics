@@ -1,0 +1,52 @@
+{
+  "title": "North Metro Challenge",
+  "slug": "north-metro-challenge",
+  "section": "competitions",
+  "order": 2,
+  "summary": "An all-day interclub challenge for all age groups, by nomination. Next challenge: Saturday 27 November 2027.",
+  "keywords": "north metro challenge northern suburbs interclub competition nominations",
+  "extra": "groups",
+  "event": true,
+  "date": "2027-11-27",
+  "when": "Saturday 27 November 2027",
+  "where": "WA Athletics Stadium",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "The North Metro Challenge has quickly become one of the highlights of our season: a full day of competition at the WA Athletics Stadium, open to all age groups by nomination."
+    },
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "Next challenge",
+          "value": "Saturday 27 November 2027"
+        },
+        {
+          "label": "Location",
+          "value": "WA Athletics Stadium"
+        },
+        {
+          "label": "Who",
+          "value": "All age groups, by nomination"
+        },
+        {
+          "label": "Previous challenges",
+          "value": "Saturday 28 November 2026 · Saturday 29 November 2025"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "title": "Photos",
+      "photos": [],
+      "slots": 10
+    },
+    {
+      "title": "Results & awards",
+      "photos": [],
+      "empty": "Results and award winners will be posted here."
+    }
+  ]
+}

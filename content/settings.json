@@ -1,0 +1,31 @@
+{
+  "name": "Joondalup Athletics Centre",
+  "short": "JAC",
+  "tagline": "Excellence in Athletics",
+  "logo": "assets/img/671eed_77a0b9bdfd7d42cbabf0c42bda524eeb_mv2_jpg.jpg",
+  "address": "Arena Joondalup, Kennedya Drive, Joondalup WA 6027",
+  "mapUrl": "https://maps.google.com/?q=Arena+Joondalup+Kennedya+Drive+Joondalup+WA+6027",
+  "email": "admin@joondalupathletics.com.au",
+  "fundraisingEmail": "fundraising@joondalupathletics.com.au",
+  "phone": "0478 601 653",
+  "facebook": "https://www.facebook.com/Joondalup.Athletic",
+  "instagram": "https://www.instagram.com/joondalup.athletics",
+  "register": "https://www.revolutionise.com.au/jac",
+  "resultsHQ": "https://www.resultshq.com.au/login",
+  "rosterSignup": "https://signup.com/group/12047332938117780116",
+  "starterGuide": "assets/files/new-parent-and-athlete-starter-guide.pdf",
+  "saturdayChecklist": "assets/files/new-parent-saturday-checklist.pdf",
+  "heroImage": "assets/img/1b5b6c_63cc70c2b2084fde8babf9ee1da606a2_mv2_jpg.jpg",
+  "award": "2025 Best Performing Metro Athletics Centre",
+  "accreditation": "assets/img/671eed_8977d4ddf8774b648d13326f5e3813f2_mv2_png.png",
+  "acknowledgement": "Joondalup Athletics Centre acknowledges the Whadjuk people of the Nyoongar nations, who are the traditional custodians of the land on which we meet, train and compete. We pay our respects to their elders, past, present & emerging.",
+  "seasonLabel": "2026-27",
+  "seasonStartYear": 2026,
+  "ageGuide": "assets/files/2026-27-age-group-guide.pdf",
+  "programs": {
+    "A": "assets/files/program-a.pdf",
+    "B": "assets/files/program-b.pdf",
+    "opening": "assets/files/opening-program.pdf",
+    "multi": "assets/files/multi-event-competition.pdf"
+  }
+}

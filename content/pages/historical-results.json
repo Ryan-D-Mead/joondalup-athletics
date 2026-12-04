@@ -1,0 +1,57 @@
+{
+  "title": "Historical results",
+  "slug": "historical-results",
+  "section": "results",
+  "order": 5,
+  "summary": "Championship and multi-day results from previous seasons.",
+  "keywords": "historical past old previous season results archive championships multi day 2024 2023",
+  "extra": "archive",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Results from previous seasons, newest first. For this season’s results, see [Results](#/results-awards). Past award winners are on [Awards nights](#/awards-nights)."
+    }
+  ],
+  "docs": [
+    {
+      "title": "2025-26 Centre Multi Day",
+      "file": "assets/files/2025-26-centre-multi-day.pdf",
+      "season": "2025-26"
+    },
+    {
+      "title": "2025-26 Junior Challenge (North) Day 1",
+      "file": "assets/files/2025-26-junior-challenge-north-day-1.pdf",
+      "season": "2025-26"
+    },
+    {
+      "title": "2025-26 Junior Challenge (North) Day 2",
+      "file": "assets/files/2025-26-junior-challenge-north-day-2.pdf",
+      "season": "2025-26"
+    },
+    {
+      "title": "2024-25 Centre Championships",
+      "file": "assets/files/2024-25-centre-championships.pdf",
+      "season": "2024-25"
+    },
+    {
+      "title": "2024-25 Centre Multi Day",
+      "file": "assets/files/2024-25-centre-multi-day.pdf",
+      "season": "2024-25"
+    },
+    {
+      "title": "2023-24 Centre Championships",
+      "file": "assets/files/2023-24-centre-championships.pdf",
+      "season": "2023-24"
+    },
+    {
+      "title": "2023-24 Centre Multi Day",
+      "file": "assets/files/2023-24-centre-multi-day.pdf",
+      "season": "2023-24"
+    },
+    {
+      "title": "Smith-Bossert Challenge 2023-24 (no longer held)",
+      "file": "assets/files/smith-bossert-challenge-2023-24-no-longer-held.pdf",
+      "season": "2023-24"
+    }
+  ]
+}

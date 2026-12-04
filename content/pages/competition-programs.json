@@ -1,0 +1,65 @@
+{
+  "title": "Competition Programs",
+  "slug": "competition-programs",
+  "section": "season",
+  "order": 2,
+  "summary": "Program A and Program B alternate each Saturday so every athlete gets every event across a fortnight.",
+  "keywords": "program a b start times marshall 7.15 7.30 order of events saturday multi event strive",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "We run two Saturday morning programs — **Program A** and **Program B** — and alternate them each week, so by the end of each fortnight every athlete has had the chance to compete in every event for their age group. We also run special event programs during summer."
+    },
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "First marshall",
+          "value": "7.15am"
+        },
+        {
+          "label": "Competition starts",
+          "value": "7.30am"
+        },
+        {
+          "label": "Start times per age group",
+          "value": "Published weekly in the Joondalup Journal and on Facebook"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Start times can change at short notice depending on the weather forecast, and event order can change due to site availability on the day."
+    },
+    {
+      "type": "paragraph",
+      "text": "Looking for the full list of events for your athlete’s age? See [Event Specifications](#/events-per-age-group)."
+    }
+  ],
+  "docs": [
+    {
+      "title": "This Saturday’s program",
+      "file": "#this-week"
+    },
+    {
+      "title": "Opening Program",
+      "file": "assets/files/opening-program.pdf"
+    },
+    {
+      "title": "Program A",
+      "file": "assets/files/program-a.pdf"
+    },
+    {
+      "title": "Program B",
+      "file": "assets/files/program-b.pdf"
+    },
+    {
+      "title": "Multi-Event Competition",
+      "file": "assets/files/multi-event-competition.pdf"
+    },
+    {
+      "title": "Strive Programs",
+      "file": "https://cdn.revolutionise.com.au/cups/waathletics/files/hoo2nxue2cbxhfjw.pdf"
+    }
+  ]
+}

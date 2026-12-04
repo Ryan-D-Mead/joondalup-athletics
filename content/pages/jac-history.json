@@ -1,0 +1,72 @@
+{
+  "title": "Our history",
+  "slug": "jac-history",
+  "section": "club",
+  "order": 3,
+  "summary": "How Joondalup Little Athletics Centre began in 1992, as told by founding secretary David Gardiner.",
+  "keywords": "history founded 1992 kim wood david gardiner prendiville perry lakes walaa founding",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Joondalup Athletics Centre has been operating since 1992. This summary was written by founding member and secretary **David Gardiner** at the end of the inaugural season."
+    },
+    {
+      "type": "timeline",
+      "rows": [
+        {
+          "when": "21 May 1992",
+          "text": "Kim Wood and David Gardiner hold the first planning meeting for a Little Athletics Centre in Joondalup, followed by weekly meetings."
+        },
+        {
+          "when": "Mid 1992",
+          "text": "After Ocean Reef Senior High School declines, Prendiville Catholic College agrees to host the centre’s 400m track and field sites."
+        },
+        {
+          "when": "August 1992",
+          "text": "Affiliated with WALAA. First office bearers: President Kim Wood, Secretary David Gardiner, Treasurer Liz Whiting, Coaching Peter Whiting."
+        },
+        {
+          "when": "Sept–Oct 1992",
+          "text": "Clubs formed: Connolly (2 Sept), Edgewater (7 Sept), Beaumaris (22 Sept), Heathridge (14 Oct)."
+        },
+        {
+          "when": "24 October 1992",
+          "text": "Centre officially opened at the first inter-club meet at Prendiville — 98 registered athletes."
+        },
+        {
+          "when": "8 November 1992",
+          "text": "First WALAA event at Perry Lakes, fielding teams in every age group except U13 and U15. 10 teams then entered the State Relays."
+        },
+        {
+          "when": "12 December 1992",
+          "text": "First inter-centre meet at Kingsway — 54 athletes."
+        },
+        {
+          "when": "13–14 March 1993",
+          "text": "State Track & Field Championships finals at Perry Lakes Stadium."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Public meetings were advertised through Heathridge, Ocean Reef, Connolly, Edgewater and Quinns Rocks primary schools. Allocated to Zone 3 with Bayswater, Belmont, Inglewood and Midland, Joondalup had 11 girls and 13 boys nominate for the 1993 State heats. These athletes qualified for the finals:"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "Adam Burns — U8 70m, 100m, long jump",
+        "Matthew Burns — U10 70m, 100m",
+        "Clinton Gardiner — U10 70m, 100m, 200m, triple jump",
+        "Rebecca Gardiner — U13 200m, high jump",
+        "Erin Groves — U10 800m",
+        "Jessica Harker — U11 400m",
+        "Charmaine Marcus-Hanks — U10 100m",
+        "Michael McConnell — U8 70m, 200m, discus, javelin"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Every inaugural athlete, club committee member and Centre Executive member received a participation certificate."
+    }
+  ]
+}

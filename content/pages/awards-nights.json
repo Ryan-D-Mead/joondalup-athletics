@@ -1,0 +1,46 @@
+{
+  "title": "Awards nights",
+  "slug": "awards-nights",
+  "section": "results",
+  "order": 4,
+  "summary": "Our junior and senior end-of-season awards nights: winners, trophies and photos.",
+  "keywords": "awards night presentation trophies winners junior senior end of season summer winter",
+  "extra": "groups",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "At the end of each season we celebrate our athletes at our junior and senior awards nights. Trophies recognise performance, improvement and commitment. See the [Awards & Recognition Policy](#/policies) for how they are decided."
+    }
+  ],
+  "groups": [
+    {
+      "title": "Junior awards night",
+      "blurb": "End-of-season trophies for our junior athletes.",
+      "photos": [],
+      "empty": "Photos and winners from the next junior awards night will be added here."
+    },
+    {
+      "title": "Senior awards night",
+      "blurb": "End-of-season awards for our senior athletes.",
+      "photos": [],
+      "empty": "Photos and winners from the next senior awards night will be added here."
+    }
+  ],
+  "docs": [
+    {
+      "title": "2024-25 Summer Award Winners",
+      "file": "assets/files/2024-25-summer-award-winners.pdf",
+      "season": "2024-25"
+    },
+    {
+      "title": "2023-24 Summer Award Winners",
+      "file": "assets/files/2023-24-summer-award-winners.pdf",
+      "season": "2023-24"
+    },
+    {
+      "title": "2023-24 Winter Award Winners",
+      "file": "assets/files/2023-24-winter-award-winners.pdf",
+      "season": "2023-24"
+    }
+  ]
+}

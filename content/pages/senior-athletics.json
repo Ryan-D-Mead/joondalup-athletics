@@ -1,0 +1,78 @@
+{
+  "title": "Senior Athletics & Strive",
+  "slug": "senior-athletics",
+  "section": "season",
+  "order": 8,
+  "summary": "Strive competition for Junior, Senior and Masters athletes, plus a social community membership for adults.",
+  "keywords": "senior strive masters adults open u20 dual membership upgrade community membership parents compete",
+  "image": "assets/img/671eed_1c7437eebae14201b7dc68719c81f41c_mv2_jpg.jpg",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "**STRIVE** is an Athletics West program that runs from October to April each year, open to Junior, Senior and Masters athletes. Competitions are held at the WA Athletics Stadium on Friday evenings, Saturday afternoons or Sunday mornings."
+    },
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "U13 to U18 (registered for Junior Athletics)",
+          "value": "Add the **Dual Membership Upgrade** to compete at Strive"
+        },
+        {
+          "label": "Other ages",
+          "value": "Choose Senior Athlete or Masters membership"
+        },
+        {
+          "label": "Training",
+          "value": "We don’t offer Strive training — many athletes have event-specific coaches. Ask us and we’ll put you in touch with one."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Strive athletes may also qualify to represent WA at Athletics Australia national events. This season we are also offering specific events for Strive athletes at our Saturday morning competition."
+    },
+    {
+      "type": "heading",
+      "text": "Community membership"
+    },
+    {
+      "type": "paragraph",
+      "text": "Athletes aged 18+ can register, train and compete at Joondalup competitions only, without Strive affiliation. It suits parents who want to compete socially and ex-athletes who still want to take part."
+    },
+    {
+      "type": "photos",
+      "photos": [
+        {
+          "image": "assets/img/1b5b6c_6c6c4ba2961c4d41a3b24c2114e7d42c_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/1b5b6c_a39b385da9324a7ba1bcb354d65d2926_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/1b5b6c_60941ff807d34e3f87c8478f32b01345_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_c375554049aa4c6ca9f245f0e07c1f08_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_3214fc185f3f4bce9c4a8d96394d0858_mv2_jpg.jpg"
+        }
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "title": "2026-27 Strive Calendar",
+      "file": "assets/files/2026-27-strive-calendar.pdf"
+    },
+    {
+      "title": "STRIVE Rules of Competition",
+      "file": "https://cdn.revolutionise.com.au/cups/waathletics/files/0deociz5sllcusef.pdf"
+    },
+    {
+      "title": "Strive Programs",
+      "file": "https://cdn.revolutionise.com.au/cups/waathletics/files/hoo2nxue2cbxhfjw.pdf"
+    }
+  ]
+}

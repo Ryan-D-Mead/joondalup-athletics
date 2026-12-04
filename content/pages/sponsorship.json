@@ -1,0 +1,35 @@
+{
+  "title": "Sponsorship",
+  "slug": "sponsorship",
+  "section": "club",
+  "order": 9,
+  "summary": "Local business? Grow your exposure in Joondalup as a 2026/27 Centre Sponsor.",
+  "keywords": "sponsorship sponsor sponsors business packages advertising partner",
+  "image": "assets/img/1b5b6c_091247011ad94d35bb00c5f4a8967df5_mv2_png.jpg",
+  "actions": [
+    {
+      "label": "Contact our fundraising team",
+      "link": "mailto:fundraising@joondalupathletics.com.au",
+      "primary": true
+    }
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "text": "Come on board"
+    },
+    {
+      "type": "paragraph",
+      "text": "Are you a local business owner wanting more exposure in the Joondalup area? We’d love you to join us as a Centre Sponsor for 2026/27. See our packages below or get in touch for more information."
+    },
+    {
+      "type": "sponsors"
+    }
+  ],
+  "docs": [
+    {
+      "title": "Sponsorship packages",
+      "file": "assets/files/sponsorship-packages.pdf"
+    }
+  ]
+}

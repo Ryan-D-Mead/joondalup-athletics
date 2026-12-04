@@ -1,0 +1,81 @@
+{
+  "products": [
+    {
+      "name": "JAC Singlet",
+      "price": 40,
+      "options": "Sizes",
+      "category": "Uniform",
+      "image": "assets/img/671eed_11220f9561654b1e8750bdf84c40f61e_mv2_png.png",
+      "link": "https://www.joondalupathletics.com.au/product-page/a"
+    },
+    {
+      "name": "JAC Polo",
+      "price": 45,
+      "options": "Sizes",
+      "category": "Uniform",
+      "image": "assets/img/671eed_477ca034bfb944a1a27a81371fa3e024_mv2_png.png",
+      "link": "https://www.joondalupathletics.com.au/product-page/mini-athletics-registration"
+    },
+    {
+      "name": "Senior singlet",
+      "price": 40,
+      "options": "Sizes",
+      "category": "Uniform",
+      "image": "assets/img/671eed_90973ae4a06344e6b10a0f2404353813_mv2_jpg.jpg",
+      "link": "https://www.joondalupathletics.com.au/product-page/b"
+    },
+    {
+      "name": "Senior crop-top",
+      "price": 45,
+      "options": "Sizes",
+      "category": "Uniform",
+      "image": "assets/img/671eed_898504aa2e01491c9341ff40d19dcf0f_mv2_jpg.jpg",
+      "link": "https://www.joondalupathletics.com.au/product-page/c"
+    },
+    {
+      "name": "JAC Bucket hat",
+      "price": 20,
+      "options": "Sizes",
+      "category": "Accessories",
+      "image": "assets/img/671eed_1d5c880f784a49fb811b0211d6f55cd8_mv2_jpg.jpg",
+      "link": "https://www.joondalupathletics.com.au/product-page/d"
+    },
+    {
+      "name": "JAC Socks",
+      "price": 15,
+      "options": "Sizes",
+      "category": "Accessories",
+      "image": "assets/img/671eed_0450f890ad57411ca6d21bfc23876286_mv2_jpg.jpg",
+      "image2": "assets/img/671eed_f543f59b7f6d4280b2b79c994ba9cac7_mv2_jpg.jpg",
+      "link": "https://www.joondalupathletics.com.au/product-page/e"
+    },
+    {
+      "name": "JAC Cooling Towel",
+      "price": 15,
+      "category": "Accessories",
+      "image": "assets/img/671eed_76f8ec9dc1a0458cb7a59b3974ecad62_mv2_jpg.jpg",
+      "image2": "assets/img/671eed_1505a63ea6cf4eee8d300d283a9d9972_mv2_jpg.jpg",
+      "link": "https://www.joondalupathletics.com.au/product-page/old-jac-polo-shirt"
+    },
+    {
+      "name": "Stubby holders",
+      "price": 3,
+      "category": "Accessories",
+      "image": "assets/img/1b5b6c_2b987128eb87443da4b7c97260cfd4a6_mv2_png.jpg",
+      "link": "https://www.joondalupathletics.com.au/product-page/old-jac-singlet"
+    },
+    {
+      "name": "7mm Christmas Tree Spikes",
+      "price": 10,
+      "category": "Competition",
+      "image": "assets/img/671eed_80e11f2a1101491b819b14889d1f8276_mv2_jpg.jpg",
+      "link": "https://www.joondalupathletics.com.au/product-page/jac-jacket"
+    },
+    {
+      "name": "Replacement bib",
+      "price": 10,
+      "category": "Competition",
+      "link": "https://www.joondalupathletics.com.au/product-page/jac-socks"
+    }
+  ]
+}

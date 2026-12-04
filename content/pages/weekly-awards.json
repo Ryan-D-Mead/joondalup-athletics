@@ -1,0 +1,29 @@
+{
+  "title": "Weekly awards & records",
+  "slug": "weekly-awards",
+  "section": "results",
+  "order": 2,
+  "summary": "Each Saturday’s award winners, personal bests and new centre records.",
+  "keywords": "weekly awards athlete of the week pb personal best records broken record breakers saturday",
+  "extra": "weekly",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Every Saturday our athletes run, jump and throw their way to new personal bests, and every so often a centre record falls. This page celebrates them week by week."
+    }
+  ],
+  "docs": [
+    {
+      "title": "Centre Records",
+      "file": "#/centre-records"
+    },
+    {
+      "title": "PB Totals",
+      "file": "assets/files/pb-totals.pdf"
+    },
+    {
+      "title": "Age Champion Points",
+      "file": "assets/files/age-champion-points.pdf"
+    }
+  ]
+}

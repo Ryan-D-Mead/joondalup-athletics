@@ -1,0 +1,81 @@
+{
+  "albums": [
+    {
+      "id": "records",
+      "title": "Record breakers",
+      "blurb": "Athletes setting personal bests and centre records.",
+      "photos": [
+        "assets/img/671eed_eb06738d3e6b4baa859ce369fe23fca1_mv2_jpg.jpg",
+        "assets/img/671eed_18433adf61f3431f8234cdf9fe7da5be_mv2_jpg.jpg",
+        "assets/img/671eed_da83a14b10184b39951fbe8628184c29_mv2_jpg.jpg"
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition day",
+      "blurb": "Saturday mornings at Arena Joondalup and State events.",
+      "photos": [
+        "assets/img/671eed_b220ad3b123847cf8e9cbe27c6897031_mv2_jpg.jpg",
+        "assets/img/671eed_ca25e7d1f85d4e55854fdb8d77c58ccd_mv2_jpg.jpg",
+        "assets/img/671eed_70cc055158ab44968ad470e2c70866f4_mv2_jpg.jpg",
+        "assets/img/671eed_484980dcfb40468884f6cf700764140a_mv2_jpg.jpg",
+        "assets/img/671eed_f46d0e949c1344e7a57315fcbc670b9c_mv2_jpg.jpg",
+        "assets/img/671eed_2926c415c88f490ca81ea56493090395_mv2_jpg.jpg",
+        "assets/img/671eed_944b4d6cc5b94da397f3582877c98324_mv2_png.png",
+        "assets/img/671eed_832680e6911f42ce8974dce2465553a9_mv2_jpg.jpg",
+        "assets/img/1b5b6c_6c6c4ba2961c4d41a3b24c2114e7d42c_mv2_jpg.jpg",
+        "assets/img/1b5b6c_a39b385da9324a7ba1bcb354d65d2926_mv2_jpg.jpg",
+        "assets/img/1b5b6c_60941ff807d34e3f87c8478f32b01345_mv2_jpg.jpg",
+        "assets/img/671eed_c375554049aa4c6ca9f245f0e07c1f08_mv2_jpg.jpg"
+      ]
+    },
+    {
+      "id": "cross-country",
+      "title": "Cross country",
+      "blurb": "Winter season training and races around Perth.",
+      "photos": [
+        "assets/img/671eed_6d1eb015601041818880e3186e5a869a_mv2_jpg.jpg",
+        "assets/img/671eed_73a410974017406694d5301433c2c9df_mv2_jpg.jpg",
+        "assets/img/671eed_f74193e5228b47718f7a9e5d9c7a7458_mv2_jpg.jpg",
+        "assets/img/671eed_d232a824ae584ed88865a48621042943_mv2_jpg.jpg",
+        "assets/img/671eed_a91dc8807dd2415fa48a7e67214385c8_mv2_jpg.jpg",
+        "assets/img/671eed_603234d57a7f4f12b04baaea4f5d214f_mv2_jpg.jpg",
+        "assets/img/671eed_54d961eeaec848b085824da3cabf9692_mv2_jpg.jpg",
+        "assets/img/671eed_1c10b8fbece04902b8d60c6f0f9ea515_mv2_jpg.jpg",
+        "assets/img/671eed_87ace7084a094dd3a33e3a791b08c30a_mv2_jpg.jpg"
+      ]
+    },
+    {
+      "id": "volunteers",
+      "title": "Our volunteers",
+      "blurb": "The parents and helpers who run every competition.",
+      "photos": [
+        "assets/img/671eed_25ce00ec32684b29bc6be8cd98570d48_mv2_jpg.jpg",
+        "assets/img/671eed_eb903a269e054c809f76768f6bcbb8d9_mv2_jpg.jpg",
+        "assets/img/671eed_5ad55db4174440f3b5b026bce97a313f_mv2_jpg.jpg",
+        "assets/img/671eed_5f8c0976535643438c069225eecdc389_mv2_jpg.jpg",
+        "assets/img/671eed_8f7ee53ee3994ca7b7daebc3e022e3b0_mv2_jpg.jpg",
+        "assets/img/671eed_b358226f865e4899bc14abb9444b5fd5_mv2_jpg.jpg"
+      ]
+    },
+    {
+      "id": "around",
+      "title": "Around the club",
+      "blurb": "Team photos, new uniforms and friends.",
+      "photos": [
+        "assets/img/671eed_32f7bf755b6a48f892245a32f8fcc5dd_mv2_jpg.jpg",
+        "assets/img/671eed_3aa076501c1940af86ad70a2dcb7abbb_mv2_jpg.jpg",
+        "assets/img/671eed_784779ff4070433dba65b3cab1c24ce8_mv2_jpg.jpg",
+        "assets/img/671eed_43ca2d88e393407c9dc45815b8b94fb0_mv2_jpg.jpg",
+        "assets/img/671eed_f6c389931a5a4ff183660bda724ff673_mv2_jpg.jpg",
+        "assets/img/671eed_87acd3c92fee4e8c99c006c102eec018_mv2_jpg.jpg",
+        "assets/img/671eed_a79e5b35c16a4ffbb5237e7d9b020ee0_mv2_jpg.jpg",
+        "assets/img/671eed_8bb07b861e764efb8025140aaed6b586_mv2_jpg.jpg",
+        "assets/img/671eed_1c8e6a9e21f64f268fef07f607f4e350_mv2_jpg.jpg",
+        "assets/img/671eed_0132081b903c40dd8281368c6cf32b5d_mv2_jpg.jpg",
+        "assets/img/a3c153_20122b9a32cc4e9a9faca835b9f82d14_mv2_jpg.jpg",
+        "assets/img/a3c153_bbf1019446e34069a3b96c18f172e810_mv2_jpg.jpg"
+      ]
+    }
+  ]
+}

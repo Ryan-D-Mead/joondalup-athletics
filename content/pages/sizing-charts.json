@@ -1,0 +1,26 @@
+{
+  "title": "Sizing charts",
+  "slug": "sizing-charts",
+  "section": "shop",
+  "order": 2,
+  "summary": "Size guides for jackets, hoodies and senior uniforms.",
+  "keywords": "sizing size chart guide fit jacket hoodie",
+  "docs": [
+    {
+      "title": "JAC Jacket",
+      "file": "assets/files/jac-jacket.pdf"
+    },
+    {
+      "title": "JAC Hoodie",
+      "file": "assets/files/jac-hoodie.pdf"
+    },
+    {
+      "title": "Senior Men Singlet",
+      "file": "assets/files/senior-men-singlet.pdf"
+    },
+    {
+      "title": "Senior Female Crop Top",
+      "file": "assets/files/senior-female-crop-top.pdf"
+    }
+  ]
+}

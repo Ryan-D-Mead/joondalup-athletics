@@ -1,0 +1,39 @@
+{
+  "title": "Competition Calendar",
+  "slug": "competition-calendar",
+  "section": "season",
+  "order": 1,
+  "summary": "Saturday competitions run from October to March. Download this season’s JAC, Strive and Athletics West calendars.",
+  "keywords": "calendar dates season schedule saturday when key dates",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Our competitions are held on Saturday mornings at Arena Joondalup, starting in October and running through to March. Here is the full 2026-27 summer season. Download the calendars on this page for the printable versions."
+    },
+    {
+      "type": "heading",
+      "text": "2026-27 summer season"
+    },
+    {
+      "type": "season_calendar"
+    },
+    {
+      "type": "note",
+      "text": "Dates can change. Check our Facebook groups and the weekly Joondalup Journal for the latest."
+    }
+  ],
+  "docs": [
+    {
+      "title": "2026-27 Season Calendar",
+      "file": "assets/files/2026-27-season-calendar.pdf"
+    },
+    {
+      "title": "2026-27 Strive Calendar",
+      "file": "assets/files/2026-27-strive-calendar.pdf"
+    },
+    {
+      "title": "Athletics West 2026-27 Season Calendar",
+      "file": "https://cdn.revolutionise.com.au/cups/waathletics/files/botfbupj6obxzq5g.pdf"
+    }
+  ]
+}

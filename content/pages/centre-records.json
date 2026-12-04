@@ -1,0 +1,54 @@
+{
+  "title": "Centre Records",
+  "slug": "centre-records",
+  "section": "results",
+  "order": 3,
+  "summary": "Club records for girls and boys, State relay records, and the Athletics West State records platform.",
+  "keywords": "records club records best ever fastest state records relay",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "We are incredibly proud of our athletes when they represent Joondalup at State, National and International competitions. Several current members are doing exceptionally well and have set club records in various age groups and events."
+    },
+    {
+      "type": "note",
+      "text": "Records shown in red are for events no longer offered at Centre level."
+    },
+    {
+      "type": "photos",
+      "photos": [
+        {
+          "image": "assets/img/671eed_eb06738d3e6b4baa859ce369fe23fca1_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_18433adf61f3431f8234cdf9fe7da5be_mv2_jpg.jpg"
+        },
+        {
+          "image": "assets/img/671eed_da83a14b10184b39951fbe8628184c29_mv2_jpg.jpg"
+        }
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "title": "Girls Records",
+      "file": "assets/files/girls-records.pdf"
+    },
+    {
+      "title": "Boys Records",
+      "file": "assets/files/boys-records.pdf"
+    },
+    {
+      "title": "State Relay Records",
+      "file": "assets/files/state-relay-records.pdf"
+    },
+    {
+      "title": "Athletics West State Records",
+      "file": "https://athletics-west-records-platform-d2b.vercel.app/"
+    },
+    {
+      "title": "Centre Record Policy",
+      "file": "assets/files/centre-record-policy.pdf"
+    }
+  ]
+}

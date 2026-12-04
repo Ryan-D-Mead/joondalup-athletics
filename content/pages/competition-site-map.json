@@ -1,0 +1,20 @@
+{
+  "title": "Competition site map",
+  "slug": "competition-site-map",
+  "section": "season",
+  "order": 4,
+  "summary": "Where every event takes place at Arena Joondalup.",
+  "keywords": "map site layout where arena joondalup track field areas parking",
+  "body": [
+    {
+      "type": "image",
+      "image": "assets/img/671eed_5d93aae45188434aa92105c71a367cfe_mv2_jpg.jpg",
+      "alt": "Competition site map of Arena Joondalup",
+      "zoom": true
+    },
+    {
+      "type": "paragraph",
+      "text": "**Address:** Arena Joondalup, Kennedya Drive, Joondalup WA 6027 — [open in Maps](https://maps.google.com/?q=Arena+Joondalup+Kennedya+Drive+Joondalup+WA+6027)"
+    }
+  ]
+}

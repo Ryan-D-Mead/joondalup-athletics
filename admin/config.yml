@@ -1,0 +1,438 @@
+# JAC website editor settings. This file sets up the forms volunteers see at /admin.
+# Only the "repo" line needs changing, once, when the club's GitHub account is set up.
+
+backend:
+  name: github
+  repo: CLUB-GITHUB-ACCOUNT/joondalup-athletics   # ← set during setup
+  branch: main
+  base_url: https://api.netlify.com                # "Sign in with GitHub" handled by Netlify
+  commit_messages:
+    create: 'Add {{collection}} “{{slug}}”'
+    update: 'Update {{collection}} “{{slug}}”'
+    delete: 'Delete {{collection}} “{{slug}}”'
+    uploadMedia: 'Upload “{{path}}”'
+    deleteMedia: 'Delete “{{path}}”'
+
+site_url: https://jac-website-preview.netlify.app
+display_url: https://jac-website-preview.netlify.app
+media_folder: assets/uploads
+public_folder: assets/uploads
+
+collections:
+
+  # ─────────────────────────── Season calendar ───────────────────────────
+  - name: season
+    label: Season calendar
+    description: Every date of the season. The homepage “This week” banner and the calendar table update from this list automatically.
+    icon: calendar_month
+    files:
+      - name: season
+        label: Season dates
+        file: content/season.json
+        format: json
+        fields:
+          - name: entries
+            label: Dates
+            label_singular: date
+            widget: list
+            collapsed: true
+            summary: '{{fields.date}} · {{fields.title}}'
+            fields:
+              - { name: date, label: Date, widget: datetime, format: 'YYYY-MM-DD', date_format: 'D MMM YYYY', time_format: false, picker_utc: true }
+              - { name: end, label: End date (multi-day events only), widget: datetime, format: 'YYYY-MM-DD', date_format: 'D MMM YYYY', time_format: false, picker_utc: true, required: false }
+              - name: kind
+                label: Type
+                widget: select
+                default: jac
+                options:
+                  - { label: 'JAC Saturday competition', value: jac }
+                  - { label: 'No JAC competition this Saturday', value: 'off' }
+                  - { label: 'State or other event', value: event }
+                  - { label: 'Key date (registrations, training, bibs…)', value: info }
+                  - { label: 'Heading row (e.g. Christmas break)', value: break }
+              - { name: title, label: Title, widget: string, hint: 'e.g. Program A & Tiny Tots' }
+              - name: program
+                label: Program (JAC competitions)
+                widget: select
+                required: false
+                hint: Links the “Events & start times” button to that program. Upload new program PDFs under Settings → Programs.
+                options:
+                  - { label: Program A, value: A }
+                  - { label: Program B, value: B }
+                  - { label: Opening Program, value: opening }
+                  - { label: Multi-Event Competition, value: multi }
+              - { name: programFile, label: Or upload a one-off program PDF, widget: file, required: false }
+              - { name: who, label: Who, widget: string, required: false, hint: 'Leave blank for “All age groups”' }
+              - { name: where, label: Where, widget: string, required: false, hint: 'Leave blank for “Arena Joondalup”' }
+              - { name: note, label: Note, widget: string, required: false, hint: 'Shown on the homepage banner, e.g. “The venue is being used for Relay for Life.”' }
+              - { name: link, label: Link to a page, widget: string, required: false, hint: 'Optional, e.g. #/state-relays' }
+
+  # ─────────────────────────── Pages ───────────────────────────
+  - name: pages
+    label: Pages
+    label_singular: page
+    description: Every page of the website. Add documents, change text, swap photos, or add a new page.
+    icon: description
+    folder: content/pages
+    extension: json
+    format: json
+    create: true
+    delete: false
+    identifier_field: slug
+    slug: '{{slug}}'
+    summary: '{{title}}'
+    sortable_fields: [title, section, order]
+    view_groups:
+      - { label: Section, field: section }
+    fields:
+      - { name: title, label: Page title, widget: string }
+      - { name: slug, label: Web address, widget: string, pattern: ['^[a-z0-9-]+$', 'Lowercase letters, numbers and dashes only'], hint: 'e.g. centre-championships. Don’t change this on existing pages, or links to the page will break.' }
+      - name: section
+        label: Menu section
+        widget: select
+        options:
+          - { label: Join, value: join }
+          - { label: Season, value: season }
+          - { label: Competitions, value: competitions }
+          - { label: Results, value: results }
+          - { label: Our Club, value: club }
+          - { label: Shop, value: shop }
+      - { name: order, label: Position in menu, widget: number, value_type: int, default: 50, hint: '1 = first' }
+      - { name: hidden, label: Hide this page, widget: boolean, default: false, required: false }
+      - { name: summary, label: Short description, widget: text, hint: 'Shown under the title, in menus and in search results.' }
+      - { name: keywords, label: Search words, widget: string, required: false, hint: 'Extra words people might search for, separated by spaces.' }
+      - { name: image, label: Feature image, widget: image, required: false }
+      - { name: imageAlt, label: Feature image description, widget: string, required: false }
+      - { name: imageFull, label: Show the feature image full width, widget: boolean, default: false, required: false }
+      - name: actions
+        label: Buttons under the title
+        widget: list
+        required: false
+        collapsed: true
+        summary: '{{fields.label}}'
+        fields:
+          - { name: label, label: Button text, widget: string }
+          - { name: link, label: Link, widget: string }
+          - { name: primary, label: Make it the main (yellow) button, widget: boolean, default: false, required: false }
+      - { name: event, label: This page is an event, widget: boolean, default: false, required: false, hint: 'Tick to show the date and venue at the top.' }
+      - { name: state, label: Athletics West state event, widget: boolean, default: false, required: false }
+      - { name: date, label: Event date, widget: datetime, format: 'YYYY-MM-DD', date_format: 'D MMM YYYY', time_format: false, picker_utc: true, required: false }
+      - { name: when, label: Event dates (as shown), widget: string, required: false, hint: 'e.g. Sat 13 & Sun 14 March 2027' }
+      - { name: where, label: Venue, widget: string, required: false }
+      - name: body
+        label: Page content
+        widget: list
+        required: false
+        collapsed: true
+        types:
+          - label: Paragraph
+            name: paragraph
+            summary: '{{fields.text}}'
+            fields:
+              - { name: text, label: Text, widget: text, hint: 'Use **bold** for bold and [link text](https://...) for links.' }
+          - label: Heading
+            name: heading
+            summary: '{{fields.text}}'
+            fields: [{ name: text, label: Heading, widget: string }]
+          - label: Bullet list
+            name: bullets
+            fields: [{ name: items, label: Points, widget: list, field: { name: item, label: Point, widget: string } }]
+          - label: Numbered list
+            name: numbered
+            fields: [{ name: items, label: Steps, widget: list, field: { name: item, label: Step, widget: string } }]
+          - label: Highlighted note
+            name: note
+            summary: '{{fields.text}}'
+            fields: [{ name: text, label: Note, widget: text }]
+          - label: Quote
+            name: quote
+            fields: [{ name: text, label: Quote, widget: text }]
+          - label: Key facts (label and value rows)
+            name: facts
+            fields:
+              - name: rows
+                label: Rows
+                widget: list
+                summary: '{{fields.label}}'
+                fields:
+                  - { name: label, label: Label, widget: string, hint: 'e.g. Date' }
+                  - { name: value, label: Value, widget: text }
+          - label: Table
+            name: table
+            fields:
+              - { name: rows, label: Table, widget: text, hint: 'One row per line. Separate columns with a | character. The first line is the header, e.g. “Age group | Max events”.' }
+          - label: Timeline
+            name: timeline
+            fields:
+              - name: rows
+                label: Moments
+                widget: list
+                summary: '{{fields.when}}'
+                fields:
+                  - { name: when, label: When, widget: string }
+                  - { name: text, label: What happened, widget: text }
+          - label: Coaches (name boxes)
+            name: coaches
+            fields: &people
+              - name: people
+                label: People
+                widget: list
+                summary: '{{fields.name}} · {{fields.role}}'
+                fields:
+                  - { name: name, label: Name, widget: string }
+                  - { name: role, label: Role, widget: string }
+                  - { name: photo, label: Photo, widget: image, required: false }
+          - label: People with photos (e.g. committee)
+            name: people
+            fields: *people
+          - label: Person with a story
+            name: person
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: role, label: Role, widget: string }
+              - { name: photo, label: Photo, widget: image }
+              - { name: text, label: Text, widget: text }
+          - label: Photo gallery
+            name: photos
+            fields:
+              - name: photos
+                label: Photos
+                widget: list
+                fields:
+                  - { name: image, label: Photo, widget: image }
+                  - { name: caption, label: Caption, widget: string, required: false }
+          - label: Single image
+            name: image
+            fields:
+              - { name: image, label: Image, widget: image }
+              - { name: alt, label: Description, widget: string, required: false }
+              - { name: zoom, label: Let people tap to enlarge, widget: boolean, default: true, required: false }
+          - label: Sponsor logos
+            name: sponsors
+            fields: [{ name: info, label: Shows all sponsors from the Sponsors section, widget: hidden, default: '' }]
+          - label: Season calendar table
+            name: season_calendar
+            fields: [{ name: info, label: Shows every date from the Season calendar, widget: hidden, default: '' }]
+      - name: groups
+        label: Photo and results sections
+        widget: list
+        required: false
+        collapsed: true
+        hint: Used on pages like Awards nights and North Metro Challenge.
+        summary: '{{fields.title}}'
+        fields:
+          - { name: title, label: Section title, widget: string }
+          - { name: blurb, label: Short description, widget: string, required: false }
+          - { name: photos, label: Photos, widget: list, required: false, field: { name: photo, label: Photo, widget: image } }
+          - { name: slots, label: Number of photo spaces to show before photos arrive, widget: number, value_type: int, required: false }
+          - { name: empty, label: Message when there are no photos yet, widget: string, required: false }
+          - name: docs
+            label: Documents
+            widget: list
+            required: false
+            summary: '{{fields.title}}'
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: file, label: File or link, widget: file, choose_url: true }
+      - name: docs
+        label: Documents & links
+        label_singular: document
+        widget: list
+        required: false
+        collapsed: true
+        summary: '{{fields.title}}'
+        hint: Shown in the side panel and in the document library. Upload a PDF or paste a web link.
+        fields:
+          - { name: title, label: Title, widget: string }
+          - { name: file, label: File or link, widget: file, choose_url: true }
+          - { name: season, label: Season, widget: string, required: false, hint: 'e.g. 2026-27 (used to group results)' }
+      - { name: special, widget: hidden }
+      - { name: extra, widget: hidden }
+      - { name: season, widget: hidden }
+
+  # ─────────────────────────── Sponsors ───────────────────────────
+  - name: sponsors
+    label: Sponsors
+    icon: handshake
+    files:
+      - name: sponsors
+        label: Sponsors
+        file: content/sponsors.json
+        format: json
+        fields:
+          - name: sponsors
+            label: Sponsors
+            label_singular: sponsor
+            widget: list
+            collapsed: true
+            summary: '{{fields.name}} ({{fields.tier}})'
+            fields:
+              - { name: name, label: Business name, widget: string }
+              - { name: tier, label: Level, widget: select, options: [Gold, Silver, Bronze], default: Silver }
+              - { name: logo, label: Logo, widget: image }
+              - { name: url, label: Website, widget: string, required: false }
+              - { name: slug, label: Profile page address, widget: string, required: false, hint: 'Gold sponsors only, e.g. fox-mortgages' }
+              - { name: tagline, label: One-line description, widget: string, required: false, hint: 'Gold sponsors only' }
+              - { name: about, label: About (paragraphs), widget: list, required: false, field: { name: paragraph, label: Paragraph, widget: text }, hint: 'Gold sponsors only. Fill this in to give them a profile page.' }
+              - { name: services, label: Services, widget: list, required: false, field: { name: service, label: Service, widget: string } }
+              - name: highlights
+                label: Highlight boxes
+                widget: list
+                required: false
+                fields:
+                  - { name: title, label: Title, widget: string }
+                  - { name: text, label: Text, widget: string }
+              - name: contact
+                label: Contact details
+                widget: list
+                required: false
+                summary: '{{fields.label}}: {{fields.value}}'
+                fields:
+                  - { name: label, label: Label, widget: string, hint: 'e.g. Phone' }
+                  - { name: value, label: Shown as, widget: string }
+                  - { name: link, label: Link, widget: string, required: false, hint: 'e.g. tel:0893049682 or mailto:name@example.com' }
+              - { name: ctaLabel, label: Main button text, widget: string, required: false }
+              - { name: ctaLink, label: Main button link, widget: string, required: false }
+
+  # ─────────────────────────── Photos ───────────────────────────
+  - name: photos
+    label: Photo albums
+    icon: photo_library
+    files:
+      - name: gallery
+        label: Club life albums
+        file: content/gallery.json
+        format: json
+        fields:
+          - name: albums
+            label: Albums
+            label_singular: album
+            widget: list
+            collapsed: true
+            summary: '{{fields.title}}'
+            fields:
+              - { name: title, label: Album title, widget: string }
+              - { name: blurb, label: Short description, widget: string, required: false }
+              - { name: photos, label: Photos, widget: list, field: { name: photo, label: Photo, widget: image } }
+              - { name: id, widget: hidden }
+
+  # ─────────────────────────── Weekly awards ───────────────────────────
+  - name: weekly
+    label: Weekly awards & records
+    icon: emoji_events
+    files:
+      - name: weekly
+        label: Weekly awards & records
+        file: content/weekly.json
+        format: json
+        fields:
+          - name: weeks
+            label: Weeks
+            label_singular: week
+            widget: list
+            summary: '{{fields.title}}'
+            fields:
+              - { name: date, label: Date, widget: datetime, format: 'YYYY-MM-DD', date_format: 'D MMM YYYY', time_format: false, picker_utc: true }
+              - { name: title, label: Title, widget: string, hint: 'e.g. Saturday 21 November' }
+              - { name: awards, label: Weekly awards, widget: list, required: false, field: { name: award, label: Award, widget: string }, hint: 'e.g. Jane Citizen — Under 10 Girls, Athlete of the Week' }
+              - { name: records, label: New records, widget: list, required: false, field: { name: record, label: Record, widget: string } }
+              - { name: photos, label: Photos, widget: list, required: false, field: { name: photo, label: Photo, widget: image } }
+
+  # ─────────────────────────── Age groups ───────────────────────────
+  - name: agegroups
+    label: Age groups & Facebook groups
+    icon: groups
+    files:
+      - name: agegroups
+        label: Age groups
+        file: content/age-groups.json
+        format: json
+        fields:
+          - name: groups
+            label: Age groups
+            widget: list
+            collapsed: true
+            allow_add: false
+            summary: '{{fields.code}}'
+            fields:
+              - { name: code, label: Age group, widget: string }
+              - { name: coachGirls, label: Girls coach, widget: string, required: false }
+              - { name: coachBoys, label: Boys coach, widget: string, required: false }
+              - { name: spec, label: Event specifications PDF, widget: file, choose_url: true }
+              - { name: fbGirls, label: Girls Facebook group number, widget: string, hint: 'The number at the end of the group’s Facebook address' }
+              - { name: fbBoys, label: Boys Facebook group number, widget: string }
+          - name: eventGroups
+            label: Event Facebook groups
+            widget: list
+            summary: '{{fields.name}}'
+            fields:
+              - { name: name, label: Group name, widget: string }
+              - { name: fb, label: Facebook group number, widget: string }
+
+  # ─────────────────────────── Shop ───────────────────────────
+  - name: shop
+    label: Shop products
+    icon: shopping_bag
+    description: Until the Square shop is connected, products listed here appear on the Shop page.
+    files:
+      - name: products
+        label: Products
+        file: content/products.json
+        format: json
+        fields:
+          - name: products
+            label: Products
+            widget: list
+            collapsed: true
+            summary: '{{fields.name}} · ${{fields.price}}'
+            fields:
+              - { name: name, label: Product, widget: string }
+              - { name: price, label: Price ($), widget: number, value_type: float }
+              - { name: category, label: Category, widget: select, options: [Uniform, Accessories, Competition, Other] }
+              - { name: options, label: Options, widget: string, required: false, hint: 'e.g. Sizes' }
+              - { name: image, label: Photo, widget: image, required: false }
+              - { name: image2, label: Second photo, widget: image, required: false }
+              - { name: link, label: Buy link, widget: string, required: false }
+
+  # ─────────────────────────── Settings ───────────────────────────
+  - name: settings
+    label: Settings
+    icon: settings
+    files:
+      - name: settings
+        label: Club details & homepage
+        file: content/settings.json
+        format: json
+        fields:
+          - { name: seasonLabel, label: Current season, widget: string, hint: 'e.g. 2026-27. Shown on buttons like “Register for 2026-27”.' }
+          - { name: seasonStartYear, label: Season start year, widget: number, value_type: int, hint: 'e.g. 2026. The age group finder works out age groups from this.' }
+          - { name: ageGuide, label: Age group guide PDF, widget: file, choose_url: true }
+          - name: programs
+            label: Programs
+            widget: object
+            hint: Upload the latest program PDFs here. Every Saturday on the season calendar links to the right one.
+            fields:
+              - { name: A, label: Program A, widget: file, choose_url: true }
+              - { name: B, label: Program B, widget: file, choose_url: true }
+              - { name: opening, label: Opening Program, widget: file, choose_url: true }
+              - { name: multi, label: Multi-Event Competition, widget: file, choose_url: true }
+          - { name: heroImage, label: Homepage photo, widget: image }
+          - { name: award, label: Award line on the homepage, widget: string, required: false }
+          - { name: register, label: Registration link, widget: string }
+          - { name: rosterSignup, label: Parent roster sign-up link, widget: string }
+          - { name: resultsHQ, label: Results HQ link, widget: string }
+          - { name: email, label: Club email, widget: string }
+          - { name: fundraisingEmail, label: Fundraising email, widget: string }
+          - { name: phone, label: Club phone, widget: string }
+          - { name: address, label: Address, widget: string }
+          - { name: mapUrl, label: Google Maps link, widget: string }
+          - { name: facebook, label: Facebook page, widget: string }
+          - { name: instagram, label: Instagram, widget: string }
+          - { name: starterGuide, label: Starter guide PDF, widget: file, choose_url: true, required: false }
+          - { name: saturdayChecklist, label: Saturday checklist PDF, widget: file, choose_url: true, required: false }
+          - { name: acknowledgement, label: Acknowledgement of Country, widget: text }
+          - { name: name, widget: hidden }
+          - { name: short, widget: hidden }
+          - { name: tagline, widget: hidden }
+          - { name: logo, widget: hidden }
+          - { name: accreditation, widget: hidden }

@@ -1,0 +1,104 @@
+{
+  "title": "State Relays",
+  "slug": "state-relays",
+  "section": "competitions",
+  "order": 4,
+  "summary": "Track and field relays for Under 7 to Open and All Abilities, for invited athletes. Entries only through JAC.",
+  "keywords": "state relays relay teams 4x100 4x400 medley field relays",
+  "event": true,
+  "state": true,
+  "date": "2026-12-12",
+  "when": "Sat 12 & Sun 13 December 2026",
+  "where": "WA Athletics Stadium",
+  "body": [
+    {
+      "type": "facts",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Saturday 12 & Sunday 13 December 2026"
+        },
+        {
+          "label": "Location",
+          "value": "WA Athletics Stadium"
+        },
+        {
+          "label": "Who",
+          "value": "Under 7 to Open (invited athletes)"
+        },
+        {
+          "label": "Entry",
+          "value": "Entries are only taken through Joondalup Athletics Centre — see Rules and Regulations"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Little Athletics track events"
+    },
+    {
+      "type": "paragraph",
+      "text": "Athletes in Under 10 to Under 18 may take part as follows:"
+    },
+    {
+      "type": "image",
+      "image": "assets/img/1b5b6c_957e333296dc4d5da26b97cf838d83c7_mv2_jpg.jpg",
+      "alt": "Relay age groups table"
+    },
+    {
+      "type": "heading",
+      "text": "Little Athletics field events"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under 17 and Under 18 athletes can combine to form Under 18 teams."
+    },
+    {
+      "type": "table",
+      "rows": "Age group | Events\nU10 Girls & Boys | Discus, Shot Put, Long Jump, Turbo Javelin\nU11 Girls & Boys | Discus, Shot Put, Long Jump, Turbo Javelin\nU12 Girls & Boys | Discus, Shot Put, Long Jump, Triple Jump\nU13 Girls & Boys | Discus, Shot Put, Long Jump, Triple Jump\nU14 Girls | Shot Put, Javelin, Long Jump, Triple Jump\nU14 Boys | Discus, Shot Put, Long Jump, Triple Jump\nU15 Girls & Boys | Shot Put, Javelin, Long Jump, Triple Jump\nU16 Girls & Boys | Shot Put, Javelin, Long Jump, Triple Jump\nU18 Girls | Shot Put, Javelin, Long Jump, Triple Jump\nU18 Boys & Mixed | Shot Put, Discus, Long Jump, Triple Jump"
+    },
+    {
+      "type": "heading",
+      "text": "Under 20 and Open"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "4 x 100m Relay — Women and Men",
+        "4 x 400m Relay — Women and Men",
+        "Distance Medley Relay (1200m, 800m, 400m, 1600m) — 2 male, 2 female",
+        "2 x Long Jump Relay — 1 male, 1 female",
+        "2 x Shot Put Relay — 1 male, 1 female"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "All Abilities / Para"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "4 x 100m Relay",
+        "4 x 200m Relay"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "title": "State Relays Event Page",
+      "file": "https://www.athleticswest.com.au/events/308093"
+    },
+    {
+      "title": "Relay Information Book",
+      "file": "assets/files/relay-information-book.pdf"
+    },
+    {
+      "title": "Track & Field Relay Policy",
+      "file": "assets/files/track-and-field-relay-policy.pdf"
+    },
+    {
+      "title": "Results",
+      "file": "https://www.athleticswest.com.au/results"
+    }
+  ]
+}

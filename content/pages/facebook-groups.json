@@ -1,0 +1,19 @@
+{
+  "title": "Facebook groups",
+  "slug": "facebook-groups",
+  "section": "join",
+  "order": 6,
+  "summary": "We use Facebook Groups for club communication. Join your age-group and event-group chats here.",
+  "keywords": "facebook group communication chat team app join request training updates",
+  "special": "fbgroups",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Once you are registered, request to join the group or groups below. **Include your child’s name** in your request so it isn’t declined — our admin will then approve it."
+    },
+    {
+      "type": "paragraph",
+      "text": "Training information and important changes are posted directly to these groups, as well as on our main Facebook page."
+    }
+  ]
+}

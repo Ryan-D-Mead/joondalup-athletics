@@ -1,0 +1,73 @@
+{
+  "title": "Committee",
+  "slug": "committee",
+  "section": "club",
+  "order": 5,
+  "summary": "Meet the 2026/27 committee who run the club.",
+  "keywords": "committee board president treasurer directors executive officer contact team brendan drew",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Our 2026/27 committee are passionate members of the WA athletics community from a diverse range of sports and backgrounds, working together to guide every athlete through their journey with JAC. Whether athletes are here for fun with friends or to compete on the big stage, we have the passion, skills and commitment to help them reach their goals."
+    },
+    {
+      "type": "paragraph",
+      "text": "Feel free to approach a committee member for help with competitions, club enquiries or athletics in general. We’re always looking for members to help grow the club — [contact admin](#/contact) if you’re interested."
+    },
+    {
+      "type": "people",
+      "people": [
+        {
+          "name": "Brendan Drew",
+          "role": "President",
+          "photo": "assets/img/671eed_90509370c176495ea64c7db0311d8b38_mv2_png.png"
+        },
+        {
+          "name": "Mathew Bouse",
+          "role": "External Liaison / Vice President",
+          "photo": "assets/img/671eed_d96c941fb80b40cea8bf5a2081b2c778_mv2_jpeg.jpg"
+        },
+        {
+          "name": "Nicole James",
+          "role": "Executive Officer",
+          "photo": "assets/img/671eed_4421784b263d4fcba829352eecc2b3b5_mv2_png.jpg"
+        },
+        {
+          "name": "Natalie Rizvi",
+          "role": "Officials Director",
+          "photo": "assets/img/671eed_0c9b01720a1d432c8512c2d7c6a97cc9_mv2_png.png"
+        },
+        {
+          "name": "Abby Kay",
+          "role": "Treasurer",
+          "photo": "assets/img/671eed_bb05c28accb449c08994a8a553262e42_mv2_jpg.jpg"
+        },
+        {
+          "name": "Luke Gillespie",
+          "role": "Development Director",
+          "photo": "assets/img/671eed_0e7cc71df68346f4b210a2e23e766b32_mv2_png.png"
+        },
+        {
+          "name": "Louise Atkinson",
+          "role": "Competition Director",
+          "photo": "assets/img/671eed_ade1fd244b3f426898be9dc05705f87f_mv2_png.jpg"
+        },
+        {
+          "name": "Paul Pesti",
+          "role": "Equipment Director",
+          "photo": "assets/img/671eed_005635babd724d75afe0bea6eb7e6f59_mv2_jpg.jpg"
+        },
+        {
+          "name": "Michelle Jenkins, Amanda Lacy & Amanda Galhardo",
+          "role": "Fundraising Team",
+          "photo": "assets/img/671eed_b573467ce4b945099e457549e59a259f_mv2_png.png"
+        },
+        {
+          "name": "Peta Drew",
+          "role": "Inclusion Officer",
+          "photo": "assets/img/671eed_7389dcc66da940febbbc04218cd4b752_mv2_png.jpg"
+        }
+      ]
+    }
+  ]
+}
