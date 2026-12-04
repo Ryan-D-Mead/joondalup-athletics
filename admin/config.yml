@@ -3,7 +3,7 @@
 
 backend:
   name: github
-  repo: CLUB-GITHUB-ACCOUNT/joondalup-athletics   # ← set during setup
+  repo: Ryan-D-Mead/joondalup-athletics   # change when the repo moves to the club account
   branch: main
   base_url: https://api.netlify.com                # "Sign in with GitHub" handled by Netlify
   commit_messages:
