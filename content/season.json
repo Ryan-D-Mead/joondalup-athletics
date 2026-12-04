@@ -1,230 +1,400 @@
 {
   "entries": [
     {
-      "kind": "info",
       "date": "2026-09-01",
-      "title": "Registrations open",
-      "where": "Online"
+      "end": "",
+      "kind": "info",
+      "title": "Registrations open (test)",
+      "program": "",
+      "programFile": "",
+      "who": "",
+      "where": "Online",
+      "note": "",
+      "link": ""
     },
     {
-      "kind": "info",
       "date": "2026-09-14",
-      "title": "Training commences",
-      "who": "See training calendar",
-      "where": "Arena Joondalup"
-    },
-    {
+      "end": "",
       "kind": "info",
+      "title": "Training commences",
+      "program": "",
+      "programFile": "",
+      "who": "See training calendar",
+      "where": "Arena Joondalup",
+      "note": "",
+      "link": ""
+    },
+    {
       "date": "2026-10-03",
+      "end": "",
+      "kind": "info",
       "title": "Bib collection & uniform sales · Come and Try Day",
+      "program": "",
+      "programFile": "",
       "who": "All families",
-      "where": "Arena Joondalup"
+      "where": "Arena Joondalup",
+      "note": "",
+      "link": ""
     },
     {
-      "kind": "jac",
       "date": "2026-10-10",
-      "title": "Opening Program",
-      "program": "opening"
-    },
-    {
+      "end": "",
       "kind": "jac",
+      "title": "Opening Program",
+      "program": "opening",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "",
+      "link": ""
+    },
+    {
       "date": "2026-10-17",
+      "end": "",
+      "kind": "jac",
       "title": "Program A",
-      "program": "A"
+      "program": "A",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "",
+      "link": ""
     },
     {
-      "kind": "off",
       "date": "2026-10-24",
+      "end": "",
+      "kind": "off",
       "title": "No JAC competition",
-      "note": "The venue is being used for Relay for Life."
+      "program": "",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "The venue is being used for Relay for Life.",
+      "link": ""
     },
     {
-      "kind": "event",
       "date": "2026-10-30",
       "end": "2026-11-01",
+      "kind": "event",
       "title": "WA All Schools Championships",
+      "program": "",
+      "programFile": "",
       "who": "U14 to U18 (nominations)",
       "where": "WA Athletics Stadium",
+      "note": "",
       "link": "#/wa-all-schools"
     },
     {
-      "kind": "jac",
       "date": "2026-10-31",
+      "end": "",
+      "kind": "jac",
       "title": "Program B & Tiny Tots",
-      "program": "B"
+      "program": "B",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "",
+      "link": ""
     },
     {
-      "kind": "jac",
       "date": "2026-11-07",
-      "title": "Program A & Tiny Tots",
-      "program": "A"
-    },
-    {
+      "end": "",
       "kind": "jac",
+      "title": "Program A & Tiny Tots",
+      "program": "A",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "",
+      "link": ""
+    },
+    {
       "date": "2026-11-14",
+      "end": "",
+      "kind": "jac",
       "title": "Program B & Tiny Tots",
-      "program": "B"
+      "program": "B",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "",
+      "link": ""
     },
     {
-      "kind": "off",
       "date": "2026-11-21",
+      "end": "",
+      "kind": "off",
       "title": "No JAC competition",
-      "note": "WA State Combined Events are on this weekend."
+      "program": "",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "WA State Combined Events are on this weekend.",
+      "link": ""
     },
     {
-      "kind": "event",
       "date": "2026-11-21",
       "end": "2026-11-22",
+      "kind": "event",
       "title": "WA State Combined Events",
+      "program": "",
+      "programFile": "",
       "who": "U12 to Open (nominations)",
       "where": "WA Athletics Stadium",
+      "note": "",
       "link": "#/state-combined"
     },
     {
-      "kind": "event",
       "date": "2026-11-28",
+      "end": "",
+      "kind": "event",
       "title": "North Metro Challenge",
+      "program": "",
+      "programFile": "",
       "who": "All age groups (nominations)",
       "where": "WA Athletics Stadium",
+      "note": "",
       "link": "#/north-metro-challenge"
     },
     {
-      "kind": "jac",
       "date": "2026-12-05",
+      "end": "",
+      "kind": "jac",
       "title": "Program A & Tiny Tots · Christmas celebration",
-      "program": "A"
+      "program": "A",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "",
+      "link": ""
     },
     {
-      "kind": "off",
       "date": "2026-12-12",
+      "end": "",
+      "kind": "off",
       "title": "No JAC competition",
-      "note": "State Track & Field Relay Championships are on this weekend."
+      "program": "",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "State Track & Field Relay Championships are on this weekend.",
+      "link": ""
     },
     {
-      "kind": "event",
       "date": "2026-12-12",
       "end": "2026-12-13",
+      "kind": "event",
       "title": "State Track & Field Relay Championships",
+      "program": "",
+      "programFile": "",
       "who": "U7 to Open (invited athletes)",
       "where": "WA Athletics Stadium",
+      "note": "",
       "link": "#/state-relays"
     },
     {
+      "date": "2026-12-14",
+      "end": "2027-01-08",
       "kind": "break",
       "title": "Christmas / New Year break",
-      "date": "2026-12-14",
-      "end": "2027-01-08"
+      "program": "",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "",
+      "link": ""
     },
     {
-      "kind": "jac",
       "date": "2027-01-09",
+      "end": "",
+      "kind": "jac",
       "title": "Unconventional Program",
-      "where": "Santiago Park"
+      "program": "",
+      "programFile": "",
+      "who": "",
+      "where": "Santiago Park",
+      "note": "",
+      "link": ""
     },
     {
-      "kind": "info",
       "date": "2027-01-11",
+      "end": "",
+      "kind": "info",
       "title": "Training recommences",
+      "program": "",
+      "programFile": "",
       "who": "See training calendar",
-      "where": "Santiago Park"
+      "where": "Santiago Park",
+      "note": "",
+      "link": ""
     },
     {
-      "kind": "jac",
       "date": "2027-01-16",
-      "title": "Program B & Tiny Tots",
-      "where": "Santiago Park",
-      "program": "B"
-    },
-    {
+      "end": "",
       "kind": "jac",
-      "date": "2027-01-23",
-      "title": "Program A & Tiny Tots",
+      "title": "Program B & Tiny Tots",
+      "program": "B",
+      "programFile": "",
+      "who": "",
       "where": "Santiago Park",
-      "program": "A"
+      "note": "",
+      "link": ""
     },
     {
-      "kind": "off",
+      "date": "2027-01-23",
+      "end": "",
+      "kind": "jac",
+      "title": "Program A & Tiny Tots",
+      "program": "A",
+      "programFile": "",
+      "who": "",
+      "where": "Santiago Park",
+      "note": "",
+      "link": ""
+    },
+    {
       "date": "2027-01-30",
+      "end": "",
+      "kind": "off",
       "title": "No JAC competition",
-      "note": "The Coles Little Athletics WA Challenge is on this weekend."
+      "program": "",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "The Coles Little Athletics WA Challenge is on this weekend.",
+      "link": ""
     },
     {
-      "kind": "event",
       "date": "2027-01-30",
       "end": "2027-01-31",
+      "kind": "event",
       "title": "Coles Little Athletics WA Challenge",
+      "program": "",
+      "programFile": "",
       "who": "U7 to U12 (nominated or qualified)",
       "where": "WA Athletics Stadium",
+      "note": "",
       "link": "#/little-athletics-challenge"
     },
     {
-      "kind": "jac",
       "date": "2027-02-06",
-      "title": "Program B & Tiny Tots",
-      "program": "B"
-    },
-    {
+      "end": "",
       "kind": "jac",
-      "date": "2027-02-13",
-      "title": "Program A & Tiny Tots",
-      "program": "A"
+      "title": "Program B & Tiny Tots",
+      "program": "B",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "",
+      "link": ""
     },
     {
-      "kind": "event",
+      "date": "2027-02-13",
+      "end": "",
+      "kind": "jac",
+      "title": "Program A & Tiny Tots",
+      "program": "A",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "",
+      "link": ""
+    },
+    {
       "date": "2027-02-19",
       "end": "2027-02-21",
+      "kind": "event",
       "title": "WA State Junior Championships",
+      "program": "",
+      "programFile": "",
       "who": "U13 to U18 (nominations)",
       "where": "WA Athletics Stadium",
+      "note": "",
       "link": "#/junior-states"
     },
     {
-      "kind": "off",
       "date": "2027-02-20",
+      "end": "",
+      "kind": "off",
       "title": "No JAC competition",
-      "note": "WA State Junior Championships are on this weekend."
+      "program": "",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "WA State Junior Championships are on this weekend.",
+      "link": ""
     },
     {
-      "kind": "jac",
       "date": "2027-02-27",
-      "title": "Centre Multi Day Competition",
-      "program": "multi"
-    },
-    {
+      "end": "",
       "kind": "jac",
-      "date": "2027-03-06",
-      "title": "Program B",
-      "program": "B"
+      "title": "Centre Multi Day Competition",
+      "program": "multi",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "",
+      "link": ""
     },
     {
-      "kind": "event",
+      "date": "2027-03-06",
+      "end": "",
+      "kind": "jac",
+      "title": "Program B",
+      "program": "B",
+      "programFile": "",
+      "who": "",
+      "where": "",
+      "note": "",
+      "link": ""
+    },
+    {
       "date": "2027-03-06",
       "end": "2027-03-07",
+      "kind": "event",
       "title": "WA State Senior Championships",
+      "program": "",
+      "programFile": "",
       "who": "U20, Open & Masters (nominations)",
       "where": "WA Athletics Stadium",
+      "note": "",
       "link": "#/senior-states"
     },
     {
-      "kind": "jac",
       "date": "2027-03-13",
-      "title": "Centre Championships A",
-      "who": "All age groups (nominations)",
-      "link": "#/centre-championships"
-    },
-    {
+      "end": "",
       "kind": "jac",
-      "date": "2027-03-14",
-      "title": "Centre Championships B",
+      "title": "Centre Championships A",
+      "program": "",
+      "programFile": "",
       "who": "All age groups (nominations)",
+      "where": "",
+      "note": "",
       "link": "#/centre-championships"
     },
     {
-      "kind": "info",
+      "date": "2027-03-14",
+      "end": "",
+      "kind": "jac",
+      "title": "Centre Championships B",
+      "program": "",
+      "programFile": "",
+      "who": "All age groups (nominations)",
+      "where": "",
+      "note": "",
+      "link": "#/centre-championships"
+    },
+    {
       "date": "2027-03-20",
+      "end": "",
+      "kind": "info",
       "title": "Wind-up, trophies & AGM",
+      "program": "",
+      "programFile": "",
       "who": "All families",
-      "where": "Arena Joondalup (time TBC)"
+      "where": "Arena Joondalup (time TBC)",
+      "note": "",
+      "link": ""
     }
   ]
 }
