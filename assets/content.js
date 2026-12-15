@@ -48,7 +48,7 @@ const SECTION_INFO = [
   { id: 'competitions', title: 'Competitions', long: 'Competitions & events', icon: 'trophy', blurb: 'Centre Championships and every Athletics West state event our athletes can enter, with dates, entry rules and documents.' },
   { id: 'results', title: 'Results', long: 'Results & records', icon: 'chart', blurb: 'Weekly results through Results HQ, weekly awards, centre records, awards nights and results from past seasons.' },
   { id: 'club', title: 'Our Club', long: 'Our club', icon: 'people', blurb: 'Who we are, club photos, our history, committee, policies and how to get involved as a volunteer, official or sponsor.' },
-  { id: 'shop', title: 'Shop', long: 'Club shop', icon: 'bag', blurb: 'Uniforms, accessories and replacement bibs.' },
+  { id: 'shop', title: 'Shop', long: 'Club shop', icon: 'bag', blurb: 'Uniforms and accessories.' },
 ];
 
 /* ── Age groups ── */
@@ -117,7 +117,7 @@ const SECTIONS = SECTION_INFO.map(s => ({ ...s, pages: Object.keys(PAGES).filter
 /* ── Photos, weekly awards, shop ── */
 const GALLERY = (DATA.gallery.albums || []).map(g => ({ ...g, id: g.id || slugify(g.title), photos: g.photos || [] }));
 const WEEKLY = (DATA.weekly.weeks || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
-const PRODUCTS = (DATA.products.products || []).map(p => ({ name: p.name, price: +p.price || 0, opts: p.options, tag: p.category || 'Other', img: p.image || null, img2: p.image2, url: p.link || '#/shop' }));
+const PRODUCTS = (DATA.products.products || []).map(p => ({ name: p.name, price: +p.price || 0, opts: p.options, tag: p.category || 'Other', img: p.image || null, img2: p.image2, url: SITE.shopUrl || p.link || '#/shop' }));
 
 /* Old Wix addresses → new pages, for when the new site goes live. */
 const REDIRECTS = {

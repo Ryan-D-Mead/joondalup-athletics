@@ -82,7 +82,7 @@
   }
   for (const a of AGE_GROUPS) INDEX.push({ type: 'Age groups', title: `${a.replace('U', 'Under ')} (${a})`, sub: 'Coach, Facebook group and events', url: `#/age-groups/${a}`, icon: 'run', hay: `${a} age group coach coaches facebook events training`, body: '' });
   for (const [t, id] of EVENT_FB) INDEX.push({ type: 'Documents & links', title: `${t} Facebook group`, sub: 'Facebook · Event groups', url: FB(id), icon: 'fb', hay: `${t} facebook group`, body: '' });
-  for (const p of PRODUCTS) INDEX.push({ type: 'Shop', title: p.name, sub: `$${p.price.toFixed(2)} · ${p.tag}`, url: p.url, icon: 'bag', hay: `${p.name} ${p.tag} shop buy`, body: '' });
+  for (const p of PRODUCTS) INDEX.push({ type: 'Shop', title: p.name, sub: SITE.shopUrl ? p.tag : `$${p.price.toFixed(2)} · ${p.tag}`, url: p.url, icon: 'bag', hay: `${p.name} ${p.tag} shop buy`, body: '' });
   for (const s of SITE.sponsors.filter(s => s.profile)) INDEX.push({ type: 'Pages', title: `${s.name} (Gold sponsor)`, sub: s.tagline, url: `#/our-sponsors/${s.slug}`, icon: 'star', hay: `${s.name} sponsor gold ${s.tagline} ${s.profile.services.join(' ')}`, body: s.profile.about.join(' ') });
   INDEX.push({ type: 'Pages', title: 'Document library', sub: 'Every form, policy, program and result in one place', url: '#/documents', icon: 'folder', hay: 'documents library downloads pdf forms all files', body: '' });
 
@@ -498,9 +498,9 @@
     },
     shop(slug, pg) {
       document.title = `${pg.title} | Joondalup Athletics Centre`;
-      return head(pg, [['Shop', '#/shop'], [pg.title]]) + `<div class="wrap" style="padding-bottom:72px">
-        <div class="products">${PRODUCTS.map(p => `<a class="card prod" href="${p.url}" target="_blank" rel="noopener"><div class="ph">${p.img ? `<img src="${p.img}" alt="${esc(p.name)}" loading="lazy"${p.img2 ? ` onmouseover="this.src='${p.img2}'" onmouseout="this.src='${p.img}'"` : ''}>` : ic('bag')}</div><div class="info"><small>${p.tag}</small><b>${esc(p.name)}</b><span class="price">$${p.price.toFixed(2)}</span></div></a>`).join('')}</div>
-        <p class="count">Buying opens the product in the current club store. Need a size? See the <a href="#/sizing-charts">sizing charts</a>. Uniform rules are on the <a href="#/uniforms">Uniforms</a> page.</p></div>`;
+      return head(pg, [[pg.title]]) + `<div class="wrap" style="padding-bottom:72px">
+        ${SITE.shopUrl ? `<p style="margin:0 0 24px"><a class="btn primary" href="${SITE.shopUrl}" target="_blank" rel="noopener">${ic('bag')}Shop online</a></p>` : ''}<div class="products">${PRODUCTS.map(p => `<a class="card prod" href="${p.url}" target="_blank" rel="noopener"><div class="ph">${p.img ? `<img src="${p.img}" alt="${esc(p.name)}" loading="lazy"${p.img2 ? ` onmouseover="this.src='${p.img2}'" onmouseout="this.src='${p.img}'"` : ''}>` : ic('bag')}</div><div class="info"><small>${p.tag}</small><b>${esc(p.name)}</b>${SITE.shopUrl ? '' : `<span class="price">$${p.price.toFixed(2)}</span>`}</div></a>`).join('')}</div>
+        <p class="count">${SITE.shopUrl ? 'Prices, sizes and stock are in the online shop.' : 'Buying opens the product in the current club store.'} Need a size? See the <a href="#/sizing-charts">sizing charts</a>. Uniform rules are on the <a href="#/uniforms">Uniforms</a> page.</p></div>`;
     },
   };
 
@@ -541,8 +541,8 @@
     if (!slug) html = viewHome();
     else if (slug === 'search') html = viewSearch(q);
     else if (slug === 'documents') html = viewDocuments(q);
+    else if (PAGES[slug]) html = viewPage(slug); // a page wins if a section shares its address (e.g. /shop)
     else if (SEC[slug]) html = viewHub(slug);
-    else if (PAGES[slug]) html = viewPage(slug);
     else if (slug in REDIRECTS) { location.replace(`#/${REDIRECTS[slug]}`); return; }
     else html = head({ title: 'Page not found', summary: 'That page has moved or doesn’t exist. Try searching for it.' }, [['Not found']]) + `<div class="wrap" style="padding-bottom:72px"><button class="btn primary" data-open-search>${ic('search')}Search the site</button></div>`;
     $('#main').innerHTML = html;

@@ -27,5 +27,6 @@
     "B": "assets/files/program-b.pdf",
     "opening": "assets/files/opening-program.pdf",
     "multi": "assets/files/multi-event-competition.pdf"
-  }
+  },
+  "shopUrl": ""
 }

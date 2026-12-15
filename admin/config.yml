@@ -421,6 +421,7 @@ collections:
           - { name: register, label: Registration link, widget: string }
           - { name: rosterSignup, label: Parent roster sign-up link, widget: string }
           - { name: resultsHQ, label: Results HQ link, widget: string }
+          - { name: shopUrl, label: Online shop address (Square), widget: string, required: false, hint: 'The Shop page links here. Prices and stock are managed in Square.' }
           - { name: email, label: Club email, widget: string }
           - { name: fundraisingEmail, label: Fundraising email, widget: string }
           - { name: phone, label: Club phone, widget: string }
