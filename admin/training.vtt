@@ -1,0 +1,176 @@
+WEBVTT
+
+00:00.000 --> 00:00.457
+Welcome.
+
+00:00.457 --> 00:05.138
+This short video shows you how to update the Joondalup Athletics website yourself.
+
+00:05.138 --> 00:06.165
+There's no coding.
+
+00:06.165 --> 00:08.620
+If you can fill in a form, you can do this.
+
+00:11.920 --> 00:12.998
+First, your login.
+
+00:12.998 --> 00:15.635
+Go to github.com, and create a free account.
+
+00:15.635 --> 00:19.050
+Use your own email address, and choose your own password.
+
+00:19.650 --> 00:23.019
+Send your username to whoever looks after the website.
+
+00:23.019 --> 00:25.328
+GitHub then emails you an invitation.
+
+00:25.328 --> 00:26.950
+Open it, and press accept.
+
+00:30.250 --> 00:34.466
+To make a change, go to the website address, and add /admin on the end.
+
+00:34.466 --> 00:35.831
+It's worth bookmarking.
+
+00:35.831 --> 00:37.672
+Then press sign in with GitHub.
+
+00:37.672 --> 00:42.600
+The first time, GitHub asks you to authorise the editor, so press the green button.
+
+00:43.200 --> 00:44.379
+This is the editor.
+
+00:44.379 --> 00:47.669
+Everything on the website is in the menu on the left.
+
+00:47.669 --> 00:52.200
+Season dates, pages, sponsors, photo albums, weekly awards, and settings.
+
+00:55.500 --> 00:56.596
+Let's add an event.
+
+00:56.596 --> 00:59.020
+Choose season calendar, then season dates.
+
+00:59.620 --> 01:01.450
+At the bottom, press add date.
+
+01:02.050 --> 01:03.790
+Pick the date, then the type.
+
+01:03.790 --> 01:05.050
+This one is an event.
+
+01:05.050 --> 01:10.030
+For a normal Saturday, you'd choose JAC Saturday competition, and then the program.
+
+01:10.630 --> 01:11.930
+Give it a title.
+
+01:12.530 --> 01:14.510
+Then press save, in the top corner.
+
+01:15.110 --> 01:17.982
+Give it a minute or two, then refresh the website.
+
+01:17.982 --> 01:19.532
+There it is, in date order.
+
+01:19.532 --> 01:23.840
+The banner on the home page uses the same list, so that updates itself too.
+
+01:27.140 --> 01:28.458
+Next, changing a page.
+
+01:28.458 --> 01:30.913
+Choose pages, then open the one you want.
+
+01:30.913 --> 01:32.470
+We'll use Centre Training.
+
+01:33.070 --> 01:34.861
+Scroll down to page content.
+
+01:34.861 --> 01:37.355
+Each part of the page is its own block.
+
+01:37.355 --> 01:39.530
+Click the small arrow to open one.
+
+01:40.130 --> 01:41.751
+Now just change the words.
+
+01:41.751 --> 01:44.120
+Two stars on each side make text bold.
+
+01:44.720 --> 01:49.160
+To swap a document, scroll to documents and links, open it, and press replace.
+
+01:49.760 --> 01:53.130
+Upload the new file from your computer, then press insert.
+
+01:53.730 --> 01:54.690
+And save.
+
+01:55.290 --> 01:58.320
+The new wording, and the new document, are now on the page.
+
+02:01.620 --> 02:03.245
+Photos work the same way.
+
+02:03.245 --> 02:06.040
+Choose photo albums, then club life albums.
+
+02:06.640 --> 02:09.690
+Press add album, give it a name, then press add photos.
+
+02:10.290 --> 02:11.821
+Press browse, then upload.
+
+02:11.821 --> 02:13.940
+Choose your photo, and press insert.
+
+02:14.540 --> 02:16.893
+Save it, and the album is on the website.
+
+02:16.893 --> 02:20.450
+Please only use photos of children whose families have agreed.
+
+02:23.750 --> 02:25.094
+One thing is separate.
+
+02:25.094 --> 02:25.644
+The shop.
+
+02:25.644 --> 02:29.920
+Prices, sizes and stock are all managed in Square, not in this editor.
+
+02:30.520 --> 02:31.437
+Made a mistake?
+
+02:31.437 --> 02:32.170
+Don't worry.
+
+02:32.170 --> 02:34.798
+Open the same item, fix it, and save again.
+
+02:34.798 --> 02:37.670
+Every version is kept, so nothing is ever lost.
+
+02:38.270 --> 02:42.715
+The written guide covers everything else, including how to start a new season.
+
+02:42.715 --> 02:44.140
+The address is on screen.
+
+02:45.240 --> 02:45.983
+And that's it.
+
+02:45.983 --> 02:48.210
+Sign in, make your change, and press save.
+
