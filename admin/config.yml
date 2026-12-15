@@ -373,7 +373,7 @@ collections:
   - name: shop
     label: Shop products
     icon: shopping_bag
-    description: Until the Square shop is connected, products listed here appear on the Shop page.
+    description: Photos shown on the website Shop page. Prices, sizes and stock are managed in Square.
     files:
       - name: products
         label: Products
