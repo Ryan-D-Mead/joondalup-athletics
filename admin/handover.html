@@ -61,38 +61,45 @@
 
   <h2>Before the call</h2>
   <ol>
-    <li><span class="who club">Club</span>Make sure someone on the call can log in to <b>Wix</b>, <b>Crazy Domains</b> and the <b>admin@</b> inbox.</li>
-    <li><span class="who club">Club</span>Have the club’s payment card ready for Netlify.</li>
+    <li><span class="who club">Club</span>For steps 6–8 (the domain, in January), make sure someone on that call can log in to <b>Wix</b>, <b>Crazy Domains</b> and the <b>admin@</b> inbox.</li>
+    <li><span class="who club">Club</span>Finish steps 1 and 2 below: Nicole creates the GitHub account and Brendan creates the Netlify account.</li>
     <li><span class="who club">Club</span>Finish the document updates and the stock count.</li>
   </ol>
   <div class="tip">Nobody needs to send a password to anyone. Each login stays with the club, and you type it in yourselves.</div>
 
   <h2>1. Create the club’s GitHub account</h2>
-  <p><span class="who club">Club</span>This account will <b>own</b> the website, so use the shared admin@ address rather than one person’s email.</p>
+  <p><span class="who club">Nicole</span>This account will <b>own</b> the website, so it uses the shared admin@ address rather than one person’s email. Do this any time before the call.</p>
   <ol>
-    <li>Go to <b>github.com</b> and press <span class="menu">Sign up</span>.</li>
-    <li>Use <b>admin@joondalupathletics.com.au</b>, choose a password and a username (AdminJAC is already taken).</li>
-    <li>Enter the code GitHub emails to that inbox.</li>
-    <li>In <span class="menu">Settings</span> → <span class="menu">Password and authentication</span>, turn on two-factor authentication. Save the recovery codes somewhere two committee members can find them.</li>
+    <li>Go to <b>github.com/signup</b>.</li>
+    <li>Email: <b>admin@joondalupathletics.com.au</b>. Choose a password. Username: <b>AdminJAC2027</b>.</li>
+    <li>Enter the code GitHub emails to the admin@ inbox. Choose the <b>Free</b> plan if asked.</li>
+    <li>Turn on two-factor authentication when GitHub asks, or later in <span class="menu">Settings</span> → <span class="menu">Password and authentication</span>. Save the recovery codes somewhere two committee members can find them.</li>
+    <li>Tell Ryan it’s done. He’ll add the account as an editor so you can try the editor straight away.</li>
   </ol>
 
-  <h2>2. Hand over the website’s files</h2>
+  <h2>2. Create the club’s Netlify account</h2>
+  <p><span class="who club">Brendan</span>Netlify puts the website online. Do this any time before the call. It doesn’t need GitHub yet.</p>
   <ol>
-    <li><span class="who ryan">Ryan</span>In the <code>joondalup-athletics</code> repository: <span class="menu">Settings</span> → <b>Danger Zone</b> → <span class="menu">Transfer</span> → type the club’s username.</li>
-    <li><span class="who club">Club</span>Open the email from GitHub and accept the transfer. <b>It expires after one day.</b></li>
+    <li>Go to <b>app.netlify.com/signup</b> and choose <b>Sign up with email</b>.</li>
+    <li>Use <b>admin@joondalupathletics.com.au</b> so the account belongs to the club, and choose a password. Keep the password with the GitHub one so Nicole can sign in too.</li>
+    <li>Confirm the email Netlify sends to the admin@ inbox (Nicole can click the link).</li>
+    <li>If Netlify asks questions to set up a team, call it <b>Joondalup Athletics Centre</b>. Skip any “deploy your first project” step.</li>
+    <li>Go to <span class="menu">Team settings</span> → <span class="menu">Billing</span>. Upgrade to the <b>Personal</b> plan (US$9 a month) and add the club’s card.</li>
+    <li>On the same page, turn on <b>auto recharge</b>.</li>
   </ol>
-  <p>All the content and history move across. Ryan and Brendan stay on as editors automatically.</p>
 
-  <h2>3. Set up hosting on Netlify</h2>
+  <h2>3. Move the website across (on the call)</h2>
+  <p>Steps 3 and 4 are done together on one call, in one sitting, because the editor stops saving until both are finished. Allow 30–45 minutes. Nicole needs the GitHub and Netlify logins and the admin@ inbox.</p>
   <ol>
-    <li><span class="who club">Club</span>Go to <b>netlify.com</b> → <span class="menu">Sign up</span> → <b>GitHub</b>, while signed in to the club’s GitHub account.</li>
-    <li><span class="who club">Club</span>Choose the <b>Personal</b> plan and add the club’s card.</li>
-    <li><span class="who both">Together</span><span class="menu">Add new project</span> → <span class="menu">Import an existing project</span> → <b>GitHub</b>. When asked which repositories Netlify can use, choose <b>Only select repositories</b> → <b>joondalup-athletics</b>.</li>
+    <li><span class="who ryan">Ryan</span>In the <code>joondalup-athletics</code> repository: <span class="menu">Settings</span> → <b>Danger Zone</b> → <span class="menu">Transfer</span> → type <b>AdminJAC2027</b>.</li>
+    <li><span class="who club">Club</span>Open the email from GitHub in the admin@ inbox and accept the transfer. <b>It expires after one day.</b></li>
+    <li><span class="who club">Club</span>In Netlify: <span class="menu">Add new project</span> → <span class="menu">Import an existing project</span> → <b>GitHub</b>, signed in as AdminJAC2027. When asked which repositories Netlify can use, choose <b>Only select repositories</b> → <b>joondalup-athletics</b>.</li>
     <li><span class="who both">Together</span>Leave every setting as it is and press <span class="menu">Deploy</span>. The website appears at a temporary netlify.app address.</li>
   </ol>
+  <p>All the content and history move across. Ryan and Brendan stay on as editors automatically, and old GitHub links redirect.</p>
   <div class="tip">The plan includes a monthly allowance of credits. Each save uses some and so do visitors. If it runs low it can top up automatically (US$5 at a time), so check that <b>auto recharge</b> is on under billing.</div>
 
-  <h2>4. Reconnect the editor’s sign-in</h2>
+  <h2>4. Reconnect the editor’s sign-in (on the call)</h2>
   <ol>
     <li><span class="who both">Together</span>In the club’s GitHub: <span class="menu">Settings</span> → <span class="menu">Developer settings</span> → <span class="menu">OAuth Apps</span> → <span class="menu">New OAuth App</span>.
       <ul><li>Name: <code>Joondalup Athletics website editor</code></li><li>Homepage URL: <code>https://joondalupathletics.com.au</code></li><li>Callback (redirect) URL: <code>https://api.netlify.com/auth/done</code></li><li>Untick <b>Expire user access tokens</b>.</li></ul></li>
